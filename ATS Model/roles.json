@@ -1,0 +1,217 @@
+{
+  "version": "0.1",
+  "updated": "2026-02-24",
+  "categories": {
+    "software_engineering": {
+      "software_engineer": [
+        "software engineer",
+        "software developer"
+      ],
+      "backend_engineer": [
+        "backend engineer",
+        "back-end engineer",
+        "backend developer"
+      ],
+      "frontend_engineer": [
+        "frontend engineer",
+        "front-end engineer",
+        "frontend developer"
+      ],
+      "fullstack_engineer": [
+        "full stack engineer",
+        "full-stack engineer",
+        "fullstack developer"
+      ],
+      "mobile_engineer": [
+        "mobile engineer",
+        "mobile developer",
+        "ios developer",
+        "android developer"
+      ],
+      "devops_engineer": [
+        "devops engineer",
+        "devops"
+      ],
+      "sre": [
+        "site reliability engineer",
+        "sre"
+      ],
+      "qa_engineer": [
+        "qa engineer",
+        "quality assurance engineer",
+        "test engineer"
+      ],
+      "security_engineer": [
+        "security engineer",
+        "application security engineer"
+      ],
+      "embedded_engineer": [
+        "embedded engineer",
+        "embedded software engineer"
+      ],
+      "game_developer": [
+        "game developer",
+        "game programmer"
+      ],
+      "ios_engineer": [
+        "ios engineer",
+        "ios developer"
+      ],
+      "android_engineer": [
+        "android engineer",
+        "android developer"
+      ],
+      "ml_engineer": [
+        "machine learning engineer",
+        "ml engineer"
+      ],
+      "data_engineer": [
+        "data engineer"
+      ],
+      "platform_engineer": [
+        "platform engineer"
+      ],
+      "cloud_engineer": [
+        "cloud engineer"
+      ],
+      "solutions_engineer": [
+        "solutions engineer",
+        "sales engineer"
+      ],
+      "build_release": [
+        "build engineer",
+        "release engineer"
+      ]
+    },
+    "data_ai": {
+      "data_scientist": [
+        "data scientist"
+      ],
+      "data_analyst": [
+        "data analyst",
+        "business intelligence analyst",
+        "bi analyst"
+      ],
+      "ml_researcher": [
+        "machine learning researcher",
+        "ml researcher"
+      ],
+      "ai_engineer": [
+        "ai engineer",
+        "applied ai engineer"
+      ],
+      "nlp_engineer": [
+        "nlp engineer",
+        "natural language processing engineer"
+      ],
+      "computer_vision": [
+        "computer vision engineer",
+        "cv engineer"
+      ],
+      "analytics_engineer": [
+        "analytics engineer"
+      ],
+      "data_architect": [
+        "data architect"
+      ],
+      "bi_engineer": [
+        "bi engineer",
+        "business intelligence engineer"
+      ]
+    },
+    "product_design": {
+      "product_manager": [
+        "product manager",
+        "pm"
+      ],
+      "product_owner": [
+        "product owner"
+      ],
+      "project_manager": [
+        "project manager"
+      ],
+      "program_manager": [
+        "program manager"
+      ],
+      "scrum_master": [
+        "scrum master"
+      ],
+      "ux_designer": [
+        "ux designer",
+        "user experience designer"
+      ],
+      "ui_designer": [
+        "ui designer",
+        "user interface designer"
+      ],
+      "product_designer": [
+        "product designer"
+      ],
+      "graphic_designer": [
+        "graphic designer"
+      ],
+      "motion_designer": [
+        "motion designer"
+      ]
+    },
+    "it_operations": {
+      "sysadmin": [
+        "system administrator",
+        "sysadmin"
+      ],
+      "network_engineer": [
+        "network engineer"
+      ],
+      "database_admin": [
+        "database administrator",
+        "dba"
+      ],
+      "it_support": [
+        "it support",
+        "helpdesk",
+        "support engineer"
+      ],
+      "security_analyst": [
+        "security analyst"
+      ],
+      "solutions_architect": [
+        "solutions architect",
+        "cloud architect"
+      ],
+      "enterprise_architect": [
+        "enterprise architect"
+      ]
+    },
+    "go_to_market": {
+      "sales": [
+        "sales",
+        "account executive",
+        "ae"
+      ],
+      "sales_dev": [
+        "sales development representative",
+        "sdr",
+        "bdr"
+      ],
+      "customer_success": [
+        "customer success",
+        "customer success manager",
+        "csm"
+      ],
+      "marketing_manager": [
+        "marketing manager",
+        "growth marketer",
+        "digital marketer"
+      ],
+      "content_marketing": [
+        "content marketer",
+        "content marketing"
+      ],
+      "product_marketing": [
+        "product marketing",
+        "product marketing manager",
+        "pmm"
+      ]
+    }
+  }
+}

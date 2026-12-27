@@ -1,0 +1,34 @@
+{
+  "job_title": "Senior Data Scientist – GenAI",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "python",
+    "tensorflow",
+    "azure ml"
+  ],
+  "responsibilities": [
+    "build, fine-tune, and deploy LLMs",
+    "contribute to CI/CD pipelines"
+  ],
+  "domain_keywords": [
+    "genai",
+    "ai/ml"
+  ],
+  "education_requirements": [
+    "bs cs or related field"
+  ],
+  "years_experience_required": "5-7 years",
+  "employment_type": "Full-Time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in genai",
+    "strong experience in enterprise systems"
+  ]
+}

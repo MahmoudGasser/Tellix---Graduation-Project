@@ -1,0 +1,40 @@
+{
+  "job_title": "Senior IT Support Engineer",
+  "seniority": "senior",
+  "required_skills": [
+    "troubleshooting",
+    "communication",
+    "virtualization",
+    "cloud platforms",
+    "backups management",
+    "itil",
+    "scripting"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "windows",
+    "linux",
+    "active directory",
+    "dns",
+    "dhcp"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "provide advanced technical support",
+    "troubleshoot hardware software network application issues",
+    "install configure and maintain servers workstations",
+    "monitor system performance and implement improvements",
+    "manage user accounts permissions access controls",
+    "document technical procedures and maintain knowledge base",
+    "coordinate with vendors for hardware procurement",
+    "ensure security compliance and perform regular audits"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bachelor degree"
+  ],
+  "years_experience_required": "2 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

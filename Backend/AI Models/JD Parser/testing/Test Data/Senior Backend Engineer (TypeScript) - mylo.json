@@ -1,0 +1,54 @@
+{
+  "job_title": "senior backend engineer",
+  "seniority": "senior",
+  "required_skills": [
+    "object-oriented programming",
+    "software development principles",
+    "unit testing",
+    "integration testing",
+    "api testing"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "typescript",
+    "restful apis",
+    "sql",
+    "nosql",
+    "mongodb",
+    "couchbase",
+    "postgresql",
+    "redis",
+    "microservice architecture"
+  ],
+  "preferred_tools_tech": [
+    "azure",
+    "aws",
+    "bash",
+    "shell",
+    "docker",
+    "kubernetes",
+    "loan management systems",
+    "core banking systems"
+  ],
+  "responsibilities": [
+    "build system functionality",
+    "integrate with systems and services",
+    "provide clean apis",
+    "ensure application performance",
+    "ensure application scalability",
+    "write modern apis",
+    "integrate with legacy systems",
+    "work with databases",
+    "contribute to company culture"
+  ],
+  "domain_keywords": [
+    "fintech",
+    "buy now pay later",
+    "sharia-compliant finance"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

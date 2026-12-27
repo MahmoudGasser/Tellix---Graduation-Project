@@ -1,0 +1,70 @@
+{
+  "job_title": "Senior Microsoft Dynamics 365 Technical Consultant",
+  "seniority": "senior",
+  "required_skills": [
+    "code review",
+    "communication",
+    "stakeholder collaboration",
+    "system architecture",
+    "performance optimization",
+    "troubleshooting"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "dynamics 365",
+    "x++",
+    "c#",
+    ".net",
+    "javascript",
+    "rest api",
+    "odata",
+    "data management framework",
+    "logic apps",
+    "azure functions",
+    "service bus",
+    "ssrs",
+    "power bi",
+    "electronic reporting",
+    "sql server",
+    "power platform",
+    "power automate",
+    "power apps",
+    "dataverse",
+    "lifecycle services",
+    "visual studio",
+    "azure devops",
+    "devops"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "lead technical architecture and solution design",
+    "customize and extend dynamics 365",
+    "architect and implement integrations",
+    "participate across the full project lifecycle",
+    "conduct code reviews and enforce devops",
+    "collaborate with functional consultants",
+    "develop custom reporting solutions",
+    "execute and support data migration strategies",
+    "ensure system performance and scalability",
+    "maintain technical documentation and deployment guides",
+    "mentor junior consultants and support pre-sales"
+  ],
+  "domain_keywords": [
+    "finance",
+    "supply chain",
+    "crm",
+    "public sector"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "hands-on experience with microsoft dynamics ax",
+    "strong expertise in x++",
+    "proven experience integrating dynamics 365 with azure",
+    "hands-on experience with power platform",
+    "strong understanding of dynamics 365 deployment models",
+    "strong system architecture and performance optimization skills"
+  ]
+}

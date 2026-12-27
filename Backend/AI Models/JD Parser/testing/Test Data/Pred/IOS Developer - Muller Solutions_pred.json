@@ -1,0 +1,49 @@
+{
+  "job_title": "iOS Developer",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "attention to detail"
+  ],
+  "required_tools_tech": [
+    "swift",
+    "objective-c",
+    "git",
+    "cocoapods",
+    "firebase",
+    "crashlytics",
+    "ci/cd pipelines"
+  ],
+  "responsibilities": [
+    "build iOS apps",
+    "collaborate with cross-functional teams",
+    "write clean code",
+    "implement APIs",
+    "perform code reviews",
+    "create user experiences",
+    "debug and tune performance"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "software engineering",
+    "related discipline",
+    "over 3 years",
+    "swift proficiency"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "proven experience in iOS development",
+    "familiarity with RESTful APIs",
+    "strong understanding of Apple’s design principles",
+    "experience with offline storage",
+    "threading and performance tuning",
+    "proficiency in Swift and Xcode",
+    "version control systems",
+    "tools like Firebase and Crashlytics",
+    "dependency management tools"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "coding standards",
+    "attention to detail",
+    "teamwork"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "angular",
+    "typescript",
+    "html",
+    "css",
+    "javascript",
+    "restful apis",
+    "git",
+    "responsive design",
+    "state management",
+    "testing frameworks"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "develop angular applications",
+    "code reviews",
+    "integrate back-end services",
+    "optimize applications",
+    "test across browsers",
+    "debug applications",
+    "translate designs",
+    "work with designers",
+    "implement functionality",
+    "ensure responsiveness"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "web development",
+    "related field"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in angular",
+    "solid understanding of html, css, js",
+    "experience with restful apis",
+    "familiarity with state management",
+    "knowledge of web performance optimization",
+    "ability to write clean code",
+    "strong problem solving skills",
+    "effective communication skills",
+    "teamwork and interpersonal skills"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "communication",
+    "customer handling"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "sql",
+    "vmware esxi"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "developing and implementing IT service delivery strategies",
+    "monitoring and analyzing service performance",
+    "collaborating with cross-functional teams",
+    "managing service requests and incidents",
+    "conducting service reviews and risk assessments",
+    "developing service catalogs and documentation",
+    "coordinating vendor relationships",
+    "implementing IT service continuity plans",
+    "communicating with stakeholders",
+    "leading IT service delivery teams"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "4 years (Preferred)",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

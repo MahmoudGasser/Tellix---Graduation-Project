@@ -1,0 +1,6 @@
+@Gp_HostAddress = http://localhost:5129
+
+GET {{Gp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

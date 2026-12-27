@@ -1,0 +1,30 @@
+{
+  "source_path": "/kaggle/input/datasets/mohamed11101/test-data-50/test_data(50).jsonl",
+  "sample_count": 50,
+  "label_issue_count": 0,
+  "label_issues": [],
+  "finetuned": {
+    "name": 96.0,
+    "job_title": 92.0,
+    "email": 100.0,
+    "phone_number": 100.0,
+    "location": 92.0,
+    "summary": 95.66,
+    "technical_skills": 80.67,
+    "soft_skills": 85.07,
+    "experience": 78.83,
+    "education": 74.95,
+    "trainings_courses": 65.72,
+    "certifications": 72.76,
+    "projects": 76.33,
+    "languages": 94.71,
+    "linkedin": 82.0,
+    "github": 94.0,
+    "overall_score": 85.49,
+    "json_valid_rate": 100.0,
+    "schema_valid_rate": 100.0,
+    "exact_match_rate": 0.0,
+    "sample_count": 50
+  },
+  "evaluation_time_seconds": 4401.54
+}

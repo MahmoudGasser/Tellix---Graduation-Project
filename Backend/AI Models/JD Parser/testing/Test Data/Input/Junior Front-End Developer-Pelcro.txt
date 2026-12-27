@@ -1,0 +1,50 @@
+Full job description
+About us
+
+Pelcro is a billing platform on a mission to transform how consumers and businesses interact. Companies worldwide rely on Pelcro to manage all their billing needs, helping them grow, accelerate payments, and unlock new revenue potential. We're leveraging AI to streamline billing processes and back-office operations, with a significant journey ahead. Pelcro processes over $100M in payments for businesses using our platform, and we're growing rapidly. With billions of data points generated, our platform offers unique insights and exciting opportunities.
+
+
+Currently, only 19% of global payments occur online, and only 14% of retail sales are digital. This presents vast opportunities, especially with the rise of AI, LLMs, Instant Payments, and crypto. Join us to seize this potential and grow together.
+
+We are seeking individuals who align with Pelcro's vision and values—strong communicators with high integrity, who remain disciplined through both good and challenging days. We cultivate a culture of open-mindedness, encourage curiosity, and consistently practice gratitude.
+
+
+We prioritize investing in our culture, creating countless memories through team activities like field trips, go-karting, skeet shooting, buggies, horse back riding, and more. Discover more about our vibrant culture on our careers page.
+
+
+About the role
+
+We're looking for a creative and detail-oriented Junior Front-End Developer to join our Professional Services team. You'll work closely with designers, engineers, product managers, and clients to implement polished, accessible, and responsive interfaces using modern front-end technologies. If you're passionate about pixel-perfect UI, love collaborating across teams, and thrive in a fast-paced, client-driven environment, this is for you.
+
+
+Key Responsibilities:
+
+Maintain and enhance the Pelcro React Elements library, ensuring high-quality documentation, usability, and scalability.
+Implement responsive and accessible UIs using HTML, CSS, JavaScript, and React—with attention to design fidelity and performance.
+Collaborate closely with cross-functional teams, including back-end developers, product managers, and UI/UX designers, to deliver impactful new features.
+Take ownership of code quality, implementing best practices in testing, performance optimization, and security.
+Drive continuous improvements in development processes and ensure timely delivery of updates.
+Contribute ideas to improve our development workflow, code quality, and team culture.
+Stay up to date on evolving front-end trends, tools, and standards.
+
+Key Requirements:
+
+0–2 years of professional experience in front-end development, with a strong focus on ReactJS.
+Proficiency in HTML, CSS, JavaScript (ES6+), and ReactJS. Familiarity with front-end tooling like Webpack, Babel, etc.
+Solid understanding of RESTful APIs and state management (Redux, Context API).
+Strong attention to detail and experience in building responsive, accessible UIs.
+Excellent communication skills and a passion for solving complex problems.
+Experience with TailwindCSS, styled-components, or another CSS-in-JS solution is nice to have. As well as exposure to Agile/Scrum workflows and ticket management tools (Asana, Jira, etc.).
+Basic understanding of SEO and front-end performance optimization.
+
+What we offer:
+
+Flexible hours in a fully remote work environment
+A supportive team with skilled senior developers who will mentor and guide you
+A collaborative, fast-paced atmosphere where your ideas are welcome
+Competitive salary based on experience
+A variety of client-facing projects that will expand your skills quickly
+
+Ready to join our team? Start by taking the assessment below:
+
+https://app.testgorilla.com/s/tgko643u

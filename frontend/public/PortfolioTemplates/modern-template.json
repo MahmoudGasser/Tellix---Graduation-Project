@@ -1,0 +1,116 @@
+{
+  "name": "ModernPortfolio",
+  "description": "Simple modern portfolio with hero, about, projects, skills, contact",
+  "sectionStyles": {
+    "HeroSection": {
+      "containerStyle": {
+        "color": "#fff",
+        "borderRadius": "8px",
+        "padding": "25px"
+      },
+      "fieldStyleOverrides": {
+        "name": { "fontWeight": "bold", "color": "#000" },
+        "headline": { "fontWeight": "normal", "color": "#000" },
+        "subheadline": { "fontWeight": "normal", "color": "#000" }
+      }
+    },
+    "AboutSection": {
+      "containerStyle": {
+        "borderRadius": "8px",
+        "padding": "25px"
+      },
+      "fieldStyleOverrides": {
+        "title": { "fontWeight": "bold", "color": "#000" },
+        "content": { "fontWeight": "normal", "color": "#000" }
+      }
+    },
+    "ProjectsSection": {
+      "containerStyle": {
+        "borderRadius": "8px",
+        "padding": "25px"
+      },
+      "fieldStyleOverrides": {
+        "title": { "fontWeight": "bold", "color": "#000" }
+      }
+    },
+    "SkillsSection": {
+      "containerStyle": {
+        "borderRadius": "8px",
+        "padding": "25px"
+      },
+      "fieldStyleOverrides": {
+        "title": { "fontWeight": "bold", "color": "#000" },
+        "skills": { "fontWeight": "normal", "color": "#000" }
+      }
+    },
+    "ContactSection": {
+      "containerStyle": {
+        "borderRadius": "8px",
+        "padding": "25px"
+      },
+      "fieldStyleOverrides": {
+        "title": { "fontWeight": "bold", "color": "#000" }
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": "hero-1",
+      "type": "HeroSection",
+      "order": 1,
+      "background": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "fields": {
+        "name": "Mohamed Ali",
+        "headline": "Full Stack Developer",
+        "subheadline": "I build web apps with React and .NET"
+      }
+    },
+    {
+      "id": "about-1",
+      "type": "AboutSection",
+      "order": 2,
+      "background": "#f8f9fa",
+      "fields": {
+        "title": "About Me",
+        "content": "Passionate software engineer with 3 years experience building web apps."
+      }
+    },
+    {
+      "id": "projects-1",
+      "type": "ProjectsSection",
+      "order": 3,
+      "background": "#ffffff",
+      "fields": {
+        "title": "Projects",
+        "items": [
+          {
+            "title": "Project A",
+            "desc": "A web app for X",
+            "link": "https://example.com/project-a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "skills-1",
+      "type": "SkillsSection",
+      "order": 4,
+      "background": "#f8f9fa",
+      "fields": {
+        "title": "Skills",
+        "skills": ["React", "TypeScript", "C#", "EF Core", "Azure"]
+      }
+    },
+    {
+      "id": "contact-1",
+      "type": "ContactSection",
+      "order": 5,
+      "background": "#ffffff",
+      "fields": {
+        "title": "Contact",
+        "email": "mohamed@example.com",
+        "phone": "+20-100-000-0000"
+      }
+    }
+  ]
+}

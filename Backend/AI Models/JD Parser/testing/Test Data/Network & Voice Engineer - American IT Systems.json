@@ -1,0 +1,15 @@
+{
+  "job_title": "network & voice engineer",
+  "seniority": "experienced",
+  "required_skills": [],
+  "preferred_skills": [],
+  "required_tools_tech": ["cisco", "avaya", "ip telephony", "voice over ip", "contact center platforms", "call manager", "uccx", "cuc", "avaya acm", "smgr", "sm", "sip", "sbc", "cisco cube", "ribbon", "media gateways", "genesys", "imagicle", "ivr scripting", "microsoft teams", "cisco expressway", "webex", "vmware", "ucs", "hyperflex", "billing systems"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["manage voice platforms", "configure troubleshoot voip", "handle contact center", "manage teams voice", "design call flows", "ensure system security", "collaborate with vendors", "support infrastructure"],
+  "domain_keywords": ["telephony", "network engineering"],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

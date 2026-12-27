@@ -1,0 +1,22 @@
+Digital Implementation Engineer
+Full job description
+Responsibilities:
+Developing and maintaining the digital backend design of a variety of mixed-signal IPs and Testchips.
+Logic synthesis, DFT implementation.
+Floorplanning and Power planning.
+Placement, Clock tree Synthesis, and Routing.
+Parasitic Extraction, Static timing analysis, different timing requirements necessary for proper operation of digital systems.
+Physical verification to ensure meeting foundry design rules (DRC), LVS, and antenna checking.
+Understanding electromigration and IR drop analysis, their importance for proper operation, checking and how to fix/avoid related violations.
+Marinating design flows to meet technology dependent requirements and customer specifications.
+Interface with the larger product team to understand design constraints, deliverable formats, customer requirements.
+
+Qualifications
+B.Sc. in Computer/Electronics Engineering with 0-2 years of industrial digital ASIC design.
+Good scripting skills for: TCL, PERL or Python, Make, Shell scripting.
+Strong problem solving and analysis abilities.
+Knowledge of physical implementation and verification tools is preferable. [Design Compiler, ICC/ICC2, PrimeTime, ICV/Calibre, Redhawk]
+Excellent command of written and spoken English language.
+Excellent verbal and written communication skills for interacting between with different design groups and customer support teams.
+Self-motivated, disciplined, proactive, and able to balance great output with meeting tight deadlines.
+Ability to produce exceptional results as an individual and team contributor.

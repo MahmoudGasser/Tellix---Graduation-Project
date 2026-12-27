@@ -1,0 +1,15 @@
+{
+  "job_title": "junior front-end developer",
+  "seniority": "junior",
+  "required_skills": ["attention to detail", "communication skills", "problem solving"],
+  "preferred_skills": ["agile workflows", "scrum workflows"],
+  "required_tools_tech": ["react", "html", "css", "javascript", "webpack", "babel", "restful apis", "redux", "context api"],
+  "preferred_tools_tech": ["tailwindcss", "styled-components", "asana", "jira"],
+  "responsibilities": ["maintain react elements library", "enhance react elements library", "ensure documentation quality", "implement responsive uis", "implement accessible uis", "collaborate with cross-functional teams", "deliver new features", "ensure code quality", "implement testing best practices", "optimize performance", "implement security practices", "drive process improvements", "ensure timely delivery", "contribute workflow ideas", "stay updated on trends"],
+  "domain_keywords": ["billing platform", "fintech", "payments", "ai", "llms", "crypto"],
+  "education_requirements": [],
+  "years_experience_required": "0-2 years",
+  "employment_type": "",
+  "location_type": "remote",
+  "must_have_phrases": []
+}

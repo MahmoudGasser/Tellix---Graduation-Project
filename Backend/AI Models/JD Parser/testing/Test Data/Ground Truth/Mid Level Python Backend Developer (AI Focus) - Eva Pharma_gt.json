@@ -1,0 +1,55 @@
+{
+  "job_title": "Mid Level Python Backend Developer (AI Focus)",
+  "seniority": "mid",
+  "required_skills": [
+    "logical thinking",
+    "problem solving",
+    "eagerness to learn",
+    "communication",
+    "debugging"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "python",
+    "fastapi",
+    "django",
+    "flask",
+    "rest api",
+    "llms",
+    "rag",
+    "genai",
+    "sql",
+    "postgresql",
+    "sql server",
+    "nosql",
+    "langchain",
+    "azure",
+    "aws",
+    "docker",
+    "ci/cd",
+    "git"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "develop and maintain restful apis",
+    "expose machine learning models via apis",
+    "write efficient sql queries",
+    "write clean and well-documented code",
+    "troubleshoot issues and follow best practices",
+    "work closely with frontend and devops teams"
+  ],
+  "domain_keywords": [
+    "pharmaceutical",
+    "healthcare"
+  ],
+  "education_requirements": [
+    "bachelor's degree in computer science",
+    "bachelor's degree in software engineering"
+  ],
+  "years_experience_required": "2+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "experience with version control (git)"
+  ]
+}

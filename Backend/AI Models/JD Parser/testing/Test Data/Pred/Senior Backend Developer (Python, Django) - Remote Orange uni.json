@@ -1,0 +1,34 @@
+{
+  "job_title": "Backend Developer",
+  "seniority": "Senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "teamwork"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Python",
+    "Django framework",
+    "ORM",
+    "migrations",
+    "admin interface",
+    "REST API with Django Rest Framework"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Create scalable services",
+    "Ensure top-notch web security and user experience"
+  ],
+  "domain_keywords": [
+    "backend"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5 years",
+  "employment_type": "Full-time",
+  "location_type": "Remote",
+  "must_have_phrases": [
+    "Python (primary)",
+    "web security principles"
+  ]
+}

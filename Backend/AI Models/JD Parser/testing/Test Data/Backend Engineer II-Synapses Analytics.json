@@ -1,0 +1,15 @@
+{
+  "job_title": "backend engineer ii",
+  "seniority": "ii",
+  "required_skills": [],
+  "preferred_skills": [],
+  "required_tools_tech": ["python", "django", "django rest framework", "restful apis", "unix", "linux", "tcp/ip", "network programming", "operating systems", "devops", "continuous integration", "automated testing", "sql", "relational databases", "tls", "ssl", "https", "git", "docker"],
+  "preferred_tools_tech": ["machine learning"],
+  "responsibilities": ["develop complex software", "deploy complex software", "collaborate with data scientists", "collaborate with business analysts", "collaborate with project managers", "design software solutions", "create software solutions", "maintain backend projects", "support backend projects", "identify improvement areas", "optimize backend projects", "create unit testing", "create functional testing", "create automation testing", "ensure code quality", "ensure reliability", "analyze business requirements", "break down requirements", "research latest technologies", "evaluate technologies", "choose appropriate technology", "work in agile environment", "contribute to process improvements", "enhance development life cycle", "contribute to devops concepts", "collaborate with frontend developers", "ensure end-to-end solutions"],
+  "domain_keywords": ["ai", "backend engineering", "software development"],
+  "education_requirements": ["bachelor's degree", "master's degree", "phd", "computer science"],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

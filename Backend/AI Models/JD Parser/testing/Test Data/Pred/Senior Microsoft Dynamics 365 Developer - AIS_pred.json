@@ -1,0 +1,73 @@
+{
+  "job_title": "",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "x++",
+    ".net",
+    "c#",
+    "javascript",
+    "power platform",
+    "azure services",
+    "lifecycle services",
+    "visual studio",
+    "source control",
+    "ssrs",
+    "power bi",
+    "dmf",
+    "power automate",
+    "power apps",
+    "security framework",
+    "service bus",
+    "electronic reporting",
+    "power platform",
+    "power automate",
+    "power apps",
+    "dataverse"
+  ],
+  "responsibilities": [
+    "lead technical architecture",
+    "design and develop solutions",
+    "implement integrations",
+    "participate in project lifecycle",
+    "conduct code reviews",
+    "translate business requirements",
+    "develop custom reports",
+    "execute data migrations",
+    "ensure system performance",
+    "maintain documentation"
+  ],
+  "domain_keywords": [
+    "finance",
+    "supply chain",
+    "crm"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in dynamics 365",
+    "strong experience in x++",
+    "strong experience in c#",
+    "strong experience in javascript",
+    "strong experience in power platform",
+    "strong experience in azure services",
+    "strong experience in lifecycles services",
+    "strong experience in visual studio",
+    "strong experience in ssrs",
+    "strong experience in power bi",
+    "strong experience in dmf",
+    "strong experience in power automate",
+    "strong experience in power apps",
+    "strong experience in security framework",
+    "hands-on experience with microsoft dynamics ax"
+
+  ]
+}

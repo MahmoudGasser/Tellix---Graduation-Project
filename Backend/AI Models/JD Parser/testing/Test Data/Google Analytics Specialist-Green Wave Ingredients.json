@@ -1,0 +1,15 @@
+{
+  "job_title": "google analytics specialist",
+  "seniority": "",
+  "required_skills": ["analytical mindset", "problem solving", "communication skills", "presentation skills"],
+  "preferred_skills": [],
+  "required_tools_tech": ["javascript", "google analytics", "ga4", "google tag manager", "looker studio", "bigquery", "google search console", "tableau"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["develop tracking strategies", "implement event tracking", "configure tag manager", "manage tag manager", "design dashboards", "build dashboards", "maintain dashboards", "visualize kpis", "provide actionable insights", "implement custom tracking", "manipulate data layer", "enhance data collection", "assess tracking setups", "optimize tracking", "conduct unit testing", "conduct end-to-end testing", "ensure data integrity", "document technical setups", "provide guidelines", "collaborate with teams", "ensure data flow", "leverage bigquery", "pull analytics data", "transform data", "monitor performance metrics", "align tracking kpis"],
+  "domain_keywords": ["b2b e-commerce", "dietary supplements", "food beverage", "animal nutrition", "personal care", "ingredient sourcing", "supply chain"],
+  "education_requirements": ["bachelor's degree"],
+  "years_experience_required": "3+ years",
+  "employment_type": "full-time",
+  "location_type": "remote",
+  "must_have_phrases": []
+}

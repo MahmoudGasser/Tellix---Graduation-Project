@@ -1,0 +1,44 @@
+Full job description
+At Müller's Solutions, we are looking for a talented and experienced iOS Developer to join our dynamic team. As an iOS Developer, you will be responsible for designing, developing, and maintaining high-quality iOS applications that provide an exceptional user experience. You will collaborate with product managers, designers, and other developers to create innovative solutions that meet the needs of our clients and users.
+
+Responsibilities:
+
+Build scalable, high-performing iOS applications using Swift and Objective-C.
+
+Collaborate with cross-functional teams (backend, design, and QA) to define app requirements and features.
+Write clean, modular, and reusable code that adheres to industry best practices.
+Implement third-party APIs, frameworks, and SDKs as needed.
+Perform code reviews to maintain code quality standards.
+Work with Apple's Human Interface Guidelines to create intuitive user experiences.
+Troubleshoot and debug to improve application performance.
+Continuously research and implement new
+
+
+Requirements
+
+Requirements:
+
+Proven experience in iOS development with Swift and/or Objective-C.
+Familiarity with RESTful APIs to connect iOS applications to back-end services.
+Strong understanding of Apple’s design principles and interface guidelines.
+Experience with offline storage, threading, and performance tuning.
+Proficient with version control systems such as Git.
+Qualifications:
+
+A Bachelor's degree in Computer Science, Software Engineering, or a related discipline is required.
+
+Candidates should have over 3 years of experience in iOS development.
+
+Proficiency in Swift, Xcode, and various iOS frameworks such as UIKit, Core Data, and Core Animation is essential.
+
+Experience with version control systems, including Git and GitHub, is preferred.
+
+Familiarity with tools such as Firebase, Crashlytics, and CI/CD pipelines for iOS applications is highly desirable.
+
+Understanding of dependency management tools like Cocoapods or Swift Package Manager is also required.
+
+Soft Skills:
+
+Outstanding problem-solving capabilities.
+Effective communication and teamwork skills.
+Strong attention to detail with a commitment to producing high-quality applications.

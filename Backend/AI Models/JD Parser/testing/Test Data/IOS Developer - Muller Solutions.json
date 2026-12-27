@@ -1,0 +1,15 @@
+{
+  "job_title": "ios developer",
+  "seniority": "",
+  "required_skills": ["problem solving", "communication", "teamwork", "attention to detail"],
+  "preferred_skills": [],
+  "required_tools_tech": ["swift", "objective-c", "xcode", "uikit", "core data", "core animation", "git", "cocoapods", "swift package manager", "restful apis"],
+  "preferred_tools_tech": ["github", "firebase", "crashlytics", "ci/cd pipelines"],
+  "responsibilities": ["build ios applications", "collaborate with cross-functional teams", "write clean code", "implement third-party apis", "perform code reviews", "follow interface guidelines", "troubleshoot application performance", "debug applications", "research new technologies"],
+  "domain_keywords": ["ios development", "mobile applications"],
+  "education_requirements": ["bachelor's degree", "computer science", "software engineering"],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": ["bachelor's degree is required", "dependency management tools required"]
+}

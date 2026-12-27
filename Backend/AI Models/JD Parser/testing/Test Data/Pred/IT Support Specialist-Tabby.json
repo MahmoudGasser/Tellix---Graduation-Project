@@ -1,0 +1,31 @@
+{
+  "job_title": "IT Support Engineer",
+  "seniority": "",
+  "required_skills": [
+    "Problem-solving"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Windows",
+    "Mac OS"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Provide first and second-level support to end-users for hardware, software, and network-related issues.",
+    "Diagnose and resolve technical problems promptly, including issues like attachments not downloading, internet connectivity problems, inaccessible websites, and repeated logouts."
+  ],
+  "domain_keywords": [
+    "FinTech"
+  ],
+  "education_requirements": [
+    "Bachelor's degree in Information Technology, Computer Science, or a related field"
+  ],
+  "years_experience_required": "6 months - 2 years",
+  "employment_type": "Full-time",
+  "location_type": "Onsite",
+  "must_have_phrases": [
+    "Hardware",
+    "Software",
+    "Network-related issues"
+  ]
+}

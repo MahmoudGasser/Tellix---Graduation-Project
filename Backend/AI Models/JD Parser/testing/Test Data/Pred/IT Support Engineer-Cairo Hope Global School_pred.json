@@ -1,0 +1,48 @@
+{
+  "job_title": "senior it support engineer",
+  "seniority": "senior",
+  "required_skills": [
+    "troubleshooting skills",
+    "communication skills",
+    "familiarity with itil processes",
+    "automation ability"
+  ],
+  "required_tools_tech": [
+    "windows",
+    "linux",
+    "virtualization",
+    "cloud platforms",
+    "active directory",
+    "dns",
+    "dhcp",
+    "itil processes"
+  ],
+  "responsibilities": [
+    "provide support",
+    "resolve issues",
+    "install/configure/maintain",
+    "monitor/system improvement",
+    "manage/user account/security",
+    "document/procedures/knowledge base",
+    "coordinate/hardware support",
+    "ensure/security/audit"
+  ],
+  "domain_keywords": [
+    "enterprise infrastructure"
+  ],
+  "education_requirements": [
+    "bachelor degree"
+  ],
+  "years_experience_required": "2+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong troubleshooting skills",
+    "strong experience in virtualization",
+    "solid understanding of cloud platforms",
+    "proven experience with backups management",
+    "excellent communication skills",
+    "familiarity with itil processes",
+    "ability to automate tasks"
+  ]
+}

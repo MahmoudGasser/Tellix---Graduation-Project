@@ -1,0 +1,42 @@
+{
+  "job_title": "Senior Software Engineer - Test",
+  "seniority": "Senior",
+  "required_skills": [
+    "Playwright (TypeScript)",
+    "Appium (Java)",
+    "Postman",
+    "JIRA/Xray",
+    "GitHub Actions",
+    "ISTQB or equivalent QA certification"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Xray",
+    "Jenkins",
+    "GitHub Actions"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Collaborate with product managers and developers to understand business and technical requirements.",
+    "Participate in backlog grooming, sprint planning, and design discussions.",
+    "Create detailed, structured test cases using Xray based on user stories and technical specs.",
+    "Manage the full testing process through JIRA/Xray, from planning to execution and closure.",
+    "Develop and maintain automated tests using Playwright with TypeScript.",
+    "Perform mobile app testing on iOS using Appium and Java.",
+    "Contribute to development team activities such as reviewing pull requests, pair programming on features or bug fixes, writing or debugging non-test-related code, and participating in technical design or architecture discussions.",
+    "Integrate automated tests into CI/CD pipelines (e.g., Jenkins, GitHub Actions).",
+    "Maintain test documentation, including plans, cases, and automation coverage.",
+    "Deliver clear, actionable test reports and participate in quality gate reviews."
+  ],
+  "domain_keywords": [
+    "AI-powered MRO software",
+    "aviation maintenance",
+    "software testing",
+    "quality assurance"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "Full-time",
+  "location_type": "hybrid",
+  "must_have_phrases": []
+}

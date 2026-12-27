@@ -1,0 +1,58 @@
+{
+  "job_title": "Front-End Developer",
+  "seniority": "",
+  "required_skills": [
+    "responsive design",
+    "write clean code",
+    "problem solving",
+    "attention to detail",
+    "communication",
+    "collaboration",
+    "teamwork",
+    "interpersonal skills",
+    "balance multiple tasks",
+    "meet tight deadlines"
+  ],
+  "preferred_skills": [
+    "web performance optimization"
+  ],
+  "required_tools_tech": [
+    "angular",
+    "typescript",
+    "html",
+    "css",
+    "javascript",
+    "rest api",
+    "git",
+    "bootstrap",
+    "material design"
+  ],
+  "preferred_tools_tech": [
+    "ngrx",
+    "redux",
+    "jasmine",
+    "karma",
+    "protractor"
+  ],
+  "responsibilities": [
+    "develop front-end applications using angular",
+    "translate design wireframes into code",
+    "integrate apis and services",
+    "optimize applications for speed and scalability",
+    "conduct code reviews",
+    "stay updated with emerging trends",
+    "troubleshoot and debug applications",
+    "test applications across browsers and devices"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bachelor's degree in computer science",
+    "bachelor's degree in web development"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "proven experience as front-end developer"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "job_title": "Senior Microsoft Developer",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    ".net",
+    "sql server",
+    "ms access",
+    "html",
+    "css",
+    "ajax",
+    "javascript",
+    "sql queries",
+    "crystal reports"
+  ],
+  "responsibilities": [
+    "design and develop software applications",
+    "implement solutions following best practices",
+    "create analysis and design documents",
+    "assist in development of use cases",
+    "work with QA team for accuracy and solution integrity",
+    "analyze customer business processes and controls",
+    "provide technical support to sales team"
+  ],
+  "domain_keywords": [
+    "software development"
+  ],
+  "education_requirements": [
+    "b.sc. computer engineer, computer science or related field"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "good organizational skills",
+    "good presentation skills",
+    "creative and self-motivated",
+    "professional and detail-oriented",
+    "cooperate with other departments",
+    "achieve tasks and objectives",
+    "work in a fast-paced environment",
+    "quickly learn new technologies",
+    "excellent written and verbal communication skills",
+    "work independently or under supervision",
+    "customer friendly attitude",
+    "knowledge of process re-engineering",
+    "customer orientation and technical expertise",
+    "result orientation and quality focus",
+    "leadership and decision making",
+    "active listening"
+  ]
+}

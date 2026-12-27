@@ -1,0 +1,33 @@
+{
+  "job_title": "iOS Developer",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "attention to detail"
+  ],
+  "required_tools_tech": [
+    "swift",
+    "crashlytics",
+    "ci/cd pipelines"
+  ],
+  "responsibilities": [
+    "build iOS apps",
+    "debug and tune performance"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "software engineering",
+    "related discipline",
+    "over 3 years",
+    "swift proficiency"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+
+    "dependency management tools"
+  ]
+}

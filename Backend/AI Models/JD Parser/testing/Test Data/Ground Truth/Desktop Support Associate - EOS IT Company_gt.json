@@ -1,0 +1,55 @@
+{
+  "job_title": "Desktop Support Associate",
+  "seniority": "",
+  "required_skills": [
+    "communication",
+    "time management",
+    "prioritisation",
+    "organisational abilities",
+    "customer service"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "microsoft office",
+    "excel",
+    "outlook"
+  ],
+  "preferred_tools_tech": [
+    "inventory tracking systems",
+    "asset management tools"
+  ],
+  "responsibilities": [
+    "fulfil materials and equipment requests",
+    "deploy desk setups and monitor configurations",
+    "provide desk-side support and quick-fix solutions",
+    "collect it equipment for terminations",
+    "assist with internal desk moves",
+    "provide troubleshooting and tier 1 support",
+    "maintain and restock it cabinets",
+    "perform level 1 vending machine maintenance",
+    "conduct vending machine planogram changes",
+    "proactively manage inventory within deployment scope",
+    "track all hardware using internal data systems",
+    "manage e-waste logistics and donation requests",
+    "receive inbound hardware and conduct inventory counts",
+    "support shipments and coordinate outbound logistics",
+    "work closely with regional inventory teams",
+    "participate in cycle counting and stock accuracy",
+    "complete special projects as assigned"
+  ],
+  "domain_keywords": [
+    "logistics",
+    "warehousing",
+    "manufacturing"
+  ],
+  "education_requirements": [
+    "associate degree in it",
+    "associate degree in computer science"
+  ],
+  "years_experience_required": "1+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "english proficiency is essential"
+  ]
+}

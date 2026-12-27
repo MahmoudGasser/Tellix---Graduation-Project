@@ -1,0 +1,15 @@
+{
+  "job_title": "mobile developer",
+  "seniority": "senior",
+  "required_skills": ["debugging", "attention to detail", "technical leadership", "mentorship", "agile teamwork"],
+  "preferred_skills": [],
+  "required_tools_tech": ["flutter", "dart", "ios", "android", "figma", "bloc", "cubit", "riverpod", "rest apis", "fcm", "apns", "gorouter", "git", "codemagic", "github actions", "testflight", "google play", "appgallery"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["design mobile applications", "build mobile applications", "maintain mobile applications", "lead feature delivery", "translate ux flows", "implement state management", "integrate rest apis", "implement authentication flows", "manage push notifications", "configure deep linking", "optimize app performance", "collaborate with cross-functional teams", "provide technical leadership", "mentor junior engineers", "contribute to architecture", "maintain code quality"],
+  "domain_keywords": ["mobile development", "digital transformation", "ai"],
+  "education_requirements": ["bachelor's degree", "computer science", "engineering", "information systems"],
+  "years_experience_required": "9+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

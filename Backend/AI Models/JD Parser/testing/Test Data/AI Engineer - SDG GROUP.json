@@ -1,0 +1,59 @@
+{
+  "job_title": "machine learning engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "teamwork",
+    "innovation",
+    "data science fundamentals",
+    "mlops practices"
+  ],
+  "preferred_skills": [
+    "consulting experience",
+    "data engineering background",
+    "cloud expertise"
+  ],
+  "required_tools_tech": [
+    "python",
+    "r",
+    "docker",
+    "kubernetes",
+    "langgraph",
+    "pydantic",
+    "azure databricks",
+    "mlflow",
+    "google vertex ai",
+    "openai",
+    "gemini",
+    "claude"
+  ],
+  "preferred_tools_tech": [
+    "azure",
+    "aws",
+    "gcp"
+  ],
+  "responsibilities": [
+    "develop ai solutions",
+    "build production systems",
+    "lead ml system industrialization",
+    "design analytics platforms",
+    "deploy llm solutions",
+    "leverage cloud apis"
+  ],
+  "domain_keywords": [
+    "artificial intelligence",
+    "data analytics",
+    "generative ai",
+    "cloud computing",
+    "consulting"
+  ],
+  "education_requirements": [
+    "computer engineering degree",
+    "telecommunications engineering degree",
+    "software engineering degree"
+  ],
+  "years_experience_required": "4+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

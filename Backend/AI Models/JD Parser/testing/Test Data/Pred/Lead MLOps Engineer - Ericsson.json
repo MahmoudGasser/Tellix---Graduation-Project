@@ -1,0 +1,35 @@
+{
+  "job_title": "ML/MLOps Lead",
+  "seniority": "",
+  "required_skills": [
+    "Model optimization"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "AWS SageMaker"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Lead the design and implementation of scalable ML infrastructure and deployment pipelines using AWS SageMaker and other cloud-native ML services",
+    "Establish MLOps best practices including model lifecycle management, automated testing, monitoring, and governance frameworks",
+    "Architect and implement Infrastructure as Code (IaC) solutions for ML workloads, ensuring reproducibility and scalability",
+    "Guide cross-functional teams in translating research prototypes into production-ready ML systems",
+    "Drive the adoption of software engineering best practices within ML workflows, including version control, CI/CD, and code quality standards",
+    "Mentor team members on ML model optimization, feature engineering, and data pipeline design",
+    "Collaborate with stakeholders to define technical requirements and ensure alignment between research initiatives and product delivery",
+    "Design and implement monitoring and observability solutions for ML models in production",
+    "Lead technical decision-making for ML platform architecture and tooling selection"
+  ],
+  "domain_keywords": [
+    "Data-intensive"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "Full-time",
+  "location_type": "Onsite",
+  "must_have_phrases": [
+    "Machine learning engineering",
+    "Initial prototyping",
+    "Scalable deployment"
+  ]
+}

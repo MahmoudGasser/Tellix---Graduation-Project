@@ -1,0 +1,67 @@
+{
+  "job_title": ".net development software engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    ".net framework",
+    "c#",
+    "wpf",
+    "windows forms applications",
+    "windows communication foundation",
+    "microsoft prism",
+    "mono framework",
+    "object-oriented programming",
+    "design patterns",
+    "web technologies",
+    "relational databases",
+    "version control tools",
+    "developing web services",
+    "html",
+    "css",
+    "javascript",
+    "ajax",
+    "sql",
+    "git"
+  ],
+  "responsibilities": [
+    "maintain and improve company products",
+    "translate application storyboards and use cases",
+    "ensure performance, quality, and responsiveness",
+    "identify and solve bottlenecks and bugs",
+    "write clean, well-designed code",
+    "produce detailed specifications",
+    "troubleshoot, test, and maintain software and databases",
+    "contribute to development lifecycle",
+    "follow industry best practices"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bs/ms degree in computer science, engineering or a related field"
+  ],
+  "years_experience_required": "1 year of experience as a software developer",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong knowledge of .net framework",
+    "strong understanding of .net framework",
+    "strong knowledge of c#",
+    "strong knowledge of wpf",
+    "strong knowledge of windows forms applications",
+    "familiarity with windows communication foundation",
+    "familiarity with microsoft prism",
+    "familiarity with mono framework",
+    "strong understanding of object-oriented programming",
+    "strong understanding of design patterns",
+    "strong understanding of fundamental design principles",
+    "good knowledge of web technologies",
+    "good knowledge of relational databases",
+    "good knowledge of version control tools",
+    "good knowledge of developing web services"
+  ]
+}

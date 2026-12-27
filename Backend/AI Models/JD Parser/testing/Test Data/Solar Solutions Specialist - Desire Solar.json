@@ -1,0 +1,38 @@
+{
+  "job_title": "solar consultant",
+  "seniority": "",
+  "required_skills": ["communication", "self-motivated", "teamwork", "work independently", "sales experience"],
+  "preferred_skills": ["solar sales experience"],
+  "required_tools_tech": [],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "develop solar solutions",
+    "present financial options",
+    "explain incentives credits",
+    "prepare sales proposals",
+    "present detailed sales proposals",
+    "present contracts",
+    "close sales",
+    "ensure smooth transition",
+    "maintain product knowledge",
+    "maintain industry knowledge",
+    "maintain regulatory knowledge",
+    "build customer relationships",
+    "provide ongoing support",
+    "follow up customers",
+    "meet sales targets",
+    "exceed sales targets"
+  ],
+  "domain_keywords": ["solar", "renewable energy", "sustainability"],
+  "education_requirements": [
+    "bachelor's degree renewable energy",
+    "bachelor's degree engineering",
+    "bachelor's degree sales",
+    "bachelor's degree marketing",
+    "bachelor's degree environmental sciences"
+  ],
+  "years_experience_required": "",
+  "employment_type": "full-time",
+  "location_type": "remote",
+  "must_have_phrases": []
+}

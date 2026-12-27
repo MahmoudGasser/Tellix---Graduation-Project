@@ -1,0 +1,67 @@
+{
+  "job_title": "Mobile Developer",
+  "seniority": "",
+  "required_skills": [
+    "mobile development",
+    "software development",
+    "problem solving",
+    "debugging",
+    "code review",
+    "agile"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "flutter",
+    "dart",
+    "git",
+    "ci/cd",
+    "figma",
+    "bloc",
+    "cubit",
+    "riverpod",
+    "rest api",
+    "json",
+    "fcm",
+    "apns",
+    "github actions",
+    "testflight",
+    "google play"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "design and maintain mobile apps",
+    "deliver end-to-end features",
+    "translate designs",
+    "implement state management",
+    "integrate APIs",
+    "set up notifications",
+    "optimize performance",
+    "lead development",
+    "mentor engineers",
+    "contribute to architecture"
+  ],
+  "domain_keywords": [
+    "mobile development",
+    "software engineering"
+  ],
+  "education_requirements": [
+    "computer science",
+    "engineering",
+    "information systems"
+  ],
+  "years_experience_required": "9+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in flutter",
+    "hands-on expertise with dart",
+    "production app experience",
+    "secure authentication flows",
+    "push notifications",
+    "modular components",
+    "git workflows",
+    "cross-functional agile teams",
+    "strong debugging skills",
+    "experience with fcm/apns"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "project coordination",
+    "clear communication",
+    "healthcare data standards",
+    "networking knowledge"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "english fluency",
+    "pacs",
+    "vna",
+    "dicom",
+    "hl7",
+    "ihe profiles",
+    "tcp/ip",
+    "ethernet",
+    "wan",
+    "ldap",
+    "active directory"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "deliver technical support",
+    "assist with system installation",
+    "respond to technical queries",
+    "investigate and resolve issues",
+    "perform maintenance",
+    "provide user training",
+    "escalate complex issues",
+    "log support cases",
+    "coordinate with clients"
+  ],
+  "domain_keywords": [
+    "healthcare",
+    "medical software",
+    "healthcare IT systems"
+  ],
+  "education_requirements": [
+    "bachelor's degree in computer science or related field (or equivalent experience)"
+  ],
+  "years_experience_required": "0-2 years of experience",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "must be fluent in english",
+    "strong technical troubleshooting and project coordination skills",
+    "ability to communicate clearly with both technical and non-technical users",
+    "familiarity with pacs and/or vna implementations and medical imaging workflows",
+    "background working with healthcare providers, imaging centers, or as a vendor in enterprise imaging",
+    "networking knowledge: tcp/ip, ethernet, wan, ldap, active directory"
+  ]
+}

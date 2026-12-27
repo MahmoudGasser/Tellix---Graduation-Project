@@ -1,0 +1,57 @@
+{
+  "job_title": "ML/MLOps Lead",
+  "seniority": "",
+  "required_skills": [
+    "machine learning",
+    "data science",
+    "software engineering",
+    "AWS SageMaker",
+    "Infrastructure as Code",
+    "CI/CD",
+    "version control",
+    "programming",
+    "Python",
+    "ML frameworks",
+    "Data Engineering"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "AWS SageMaker",
+    "CloudFormation",
+    "CDK",
+    "Terraform",
+    "Docker",
+    "Kubernetes",
+    "Git",
+    "CI/CD",
+    "ETL/ELT",
+    "Data Versioning",
+    "Feature Stores"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "lead the design and implementation of scalable ML infrastructure and deployment pipelines",
+    "establish MLOps best practices",
+    "architect and implement IaC solutions",
+    "guide cross-functional teams",
+    "drive adoption of software engineering best practices",
+    "mentor team members",
+    "collaborate with stakeholders",
+    "design and implement monitoring and observability solutions",
+    "lead technical decision-making",
+    "translate research prototypes into production-ready ML systems"
+  ],
+  "domain_keywords": [
+    "Machine Learning",
+    "Data Science",
+    "Software Engineering",
+    "AWS SageMaker",
+    "CI/CD",
+    "Version Control"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

@@ -1,0 +1,52 @@
+{
+  "job_title": "Senior Java Developer",
+  "seniority": "senior",
+  "required_skills": [
+    "object-oriented programming",
+    "design patterns",
+    "tdd",
+    "code review",
+    "mentoring",
+    "troubleshooting",
+    "multi-threading",
+    "agile"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "java",
+    "j2ee",
+    "spring-mvc",
+    "spring-boot",
+    "rest api",
+    "jpa",
+    "junit",
+    "mockito",
+    "http",
+    "html",
+    "json",
+    "sql",
+    "mysql",
+    "postgresql",
+    "oracle",
+    "sql server"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "execute on backlog in agile sprints",
+    "collaborate with product management and engineering",
+    "mentor and code review remote team",
+    "set best practices and write documentation",
+    "troubleshoot with support team and customers",
+    "provide technology recommendations and strategy",
+    "formulate and execute test plans",
+    "work on urgent issues"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "7+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "solid understanding of object-oriented programming"
+  ]
+}

@@ -1,0 +1,29 @@
+Full job description
+mylo is a fintech platform dedicated to helping millions of people and businesses thrive by providing accessible and responsible financial solutions. Whether you’re purchasing a mobile phone, a new jacket, a flight ticket, a comfy couch, or even covering school tuition, mylo enables you to buy now and pay later at thousands of points of sale across Egypt. Born out of B.TECH—Egypt’s leading electronics and appliances retailer with over 27 years of experience in offering buy now, pay later solutions—mylo brings a legacy of trust and innovation to the fintech space. All mylo products are fully Sharia-compliant, ensuring ethical and inclusive financial practices.
+
+Responsibilities:
+
+Responsible for the system build and functionality.
+Integrate the application with all required systems and services and provide clean and easy to use APIs and data streams for the frontend part of the system.
+Full responsibility for the application functionality, performance and scalability.
+You know how to write clean modern APIs, integrate with legacy systems and work with databases.
+As an integrative member of the mylo team, you are actively contributing to the creation of a safe, collaborative, growth-focused, purposeful, values-driven, and diverse company culture across all organizational levels.
+
+
+Requirements
+5+ years of professional experience as a software engineer and have expertise particularly in Typescript
+Deep knowledge of Object-Oriented Programming (OOP) and software development principles.
+Significant experience writing and utilizing autonomous service-oriented RESTful API services and tuning largescale apps Excellent knowledge of relational/non-relational DB, including SQL and NoSQL (MongoDB, Couchbase, SQL/PostgreSQL and Redis etc.) .
+Experience with building microservice architecture.
+Ability to write effective unit, integration, and API tests.
+Potentially have knowledge of immutable infrastructure, infrastructure automation & provisioning tools.
+Experience on cloud technologies (Azure, AWS) and scripting (Bash, Shell), Docker, Kubernetes is a big plus
+You have experience with loan management systems and core banking systems a big plus.
+
+
+Benefits
+
+Office environment: When you come to our b_labs office, you'll find creative workspaces, a well-equipped kitchen, and an open design to foster collaboration between teams.
+
+Equipment: From "Day 1" you will receive all the equipment you need be successful at work. Therefore, you can choose your laptop and get all the tools you need to stay on top of your game.
+

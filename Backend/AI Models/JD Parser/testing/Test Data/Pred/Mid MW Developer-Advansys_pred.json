@@ -1,0 +1,47 @@
+{
+  "job_title": "",
+  "seniority": "mid",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "java",
+    ".net",
+    "tibco",
+    "scripting languages",
+    "jms",
+    "soap/restful services",
+    "api management"
+  ],
+  "responsibilities": [
+    "design, develop, and maintain middleware components",
+    "implement integration solutions",
+    "ensure reliable and secure data exchange",
+    "collaborate with cross-functional teams",
+    "monitor, troubleshoot, and optimize middleware performance",
+    "document middleware architecture"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "information technology",
+    "related field"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in middleware development and support",
+    "knowledge of middleware tools and platforms",
+    "experience with message-oriented middleware",
+    "proficiency in programming languages",
+    "knowledge of integration patterns",
+    "strong problem-solving and analytical skills",
+    "experience working in Agile environments",
+    "good communication and teamwork skills"
+  ]
+}

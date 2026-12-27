@@ -1,0 +1,58 @@
+{
+  "job_title": "senior software engineer - test",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "collaborative mindset",
+    "agile scrum methodologies"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "playwright",
+    "typescript",
+    "appium",
+    "java",
+    "postman",
+    "jira",
+    "xray",
+    "javascript",
+    "ios"
+  ],
+  "preferred_tools_tech": [
+    "jenkins",
+    "github actions",
+    "browserstack",
+    "sauce labs"
+  ],
+  "responsibilities": [
+    "collaborate with product managers",
+    "participate in sprint planning",
+    "create test cases xray",
+    "manage tests in jira",
+    "develop automated tests playwright",
+    "maintain automated test suites",
+    "perform ios mobile testing",
+    "review pull requests",
+    "pair program on features",
+    "write utility code",
+    "debug production code",
+    "conduct api testing",
+    "validate api endpoints",
+    "integrate tests ci/cd",
+    "collaborate with devops teams",
+    "troubleshoot test environments",
+    "maintain test documentation",
+    "deliver test reports",
+    "mentor junior qa engineers"
+  ],
+  "domain_keywords": [
+    "aviation",
+    "mro software",
+    "aviation maintenance"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "3+ years",
+  "employment_type": "full-time",
+  "location_type": "hybrid",
+  "must_have_phrases": []
+}

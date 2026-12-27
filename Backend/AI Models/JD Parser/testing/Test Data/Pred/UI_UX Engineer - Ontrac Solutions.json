@@ -1,0 +1,46 @@
+{
+  "job_title": "UI/UX Engineer",
+  "seniority": "",
+  "required_skills": [
+    "blazor",
+    "react",
+    "dotnet",
+    "ux design principles",
+    "azure authentication and security patterns"
+  ],
+  "preferred_skills": [
+    "power bi embedded"
+  ],
+  "required_tools_tech": [
+    "blazor",
+    "react",
+    ".net",
+    "azure"
+  ],
+  "preferred_tools_tech": [
+    "blazor"
+  ],
+  "responsibilities": [
+    "deliver production-ready dashboards and decision interfaces",
+    "establish reusable ui/ux patterns for ai and bi products",
+    "integrate blazor (server/wasm) or react with dotnet apis",
+    "design ux for ai-driven dashboards, alerts, and operational workflows",
+    "build frontends with strict security controls for sensitive data",
+    "integrate with dotnet backend apis secured via entra id",
+    "collaborate with data science, bi, and automation teams",
+    "design intuitive interfaces for fraud monitoring dashboards, customer analytics portals, and network performance tools"
+  ],
+  "domain_keywords": [
+    "telecom",
+    "fintech"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "blazor or react",
+    "dotnet api integration",
+    "azure authentication and security patterns"
+  ]
+}

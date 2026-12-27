@@ -1,0 +1,15 @@
+{
+  "job_title": "devops engineer",
+  "seniority": "",
+  "required_skills": ["problem solving", "troubleshooting", "communication", "interpersonal skills", "teamwork", "independent work", "attention to detail", "multitasking", "security best practices"],
+  "preferred_skills": [],
+  "required_tools_tech": ["lan", "wan", "vpn", "wireless", "firewall", "virtualization"],
+  "preferred_tools_tech": ["ccna", "comptia network+", "cissp"],
+  "responsibilities": ["manage on-premises infrastructure","manage on-premises infrastructure", "monitor system performance", "perform system maintenance", "design network configurations", "implement network configurations","manage network configurations", "troubleshoot connectivity issues", "optimize network traffic", "configure firewalls", "manage firewalls", "manage port configurations", "implement security protocols","maintain security protocols", "conduct security audits", "perform vulnerability assessments", "manage user accounts", "manage access control", "perform backups", "perform recovery procedures", "maintain documentation", "collaborate with it teams", "provide technical support", "support infrastructure upgrades"],
+  "domain_keywords": [],
+  "education_requirements": ["bachelor degree information technology", "bachelor degree computer science"],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

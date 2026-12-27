@@ -1,0 +1,41 @@
+Full job description
+About us
+
+Infomineo is a pioneering global AI-enhanced research company that transforms how businesses access, analyze, and act on critical intelligence. We've evolved from traditional business research outsourcing to become the strategic partner that combines cutting-edge artificial intelligence with deep human expertise. We offer 3 services to our global clients (leading consulting companies, Fortune 500 companies, and government entities): AI and Data Advisory, Next-Gen Insights and Resource Scaling. This is made possible by relying on 3 pillars of excellence: 1) 350+ industry experts spread across 5 offices (Cairo, Casablanca, Mexico City, Dubai, Barcelona), 2) Our proprietary AI orchestrator, 3) Extensive knowledge assets combining 500,000+ delivered case studies and database subscriptions.
+
+Ready to kick start your career with us?
+
+Become the AI & Automation Rockstar at Infomineo!
+
+Do you dream of using cutting-edge AI and automation to revolutionize how businesses operate?
+
+Infomineo, a fast-growing business insights powerhouse, is seeking a Senior Research & Development Engineer to join our ranks and spearhead the development of next-gen solutions for our global clientele.
+
+Why Infomineo? Here's what sets us apart:
+
+Shape the Future of Business Insights: You'll be at the forefront, designing and implementing AI-driven solutions that automate tasks and boost efficiency across our entire service spectrum (Business Research, Content, Design, and Data Analytics).
+Work with the Big Players: Our clients are industry leaders - Fortune 500s, consultancies, governments, and NGOs - and you'll play a vital role in supporting their success.
+Become an AI & Automation Guru: We foster continuous learning. Expect to stay on top of the latest advancements and actively propose and implement improvements.
+Global Impact, Local Connections: Infomineo boasts a vibrant international team with offices across 5 continents. Collaborate with diverse, brilliant minds and gain exposure to a variety of industries and regions.
+Thrive in a Collaborative Culture: We value intellectual curiosity, creativity, and a "can-do" attitude. You'll be encouraged to contribute your ideas and make a real difference in the company's growth.
+Does this sound like your dream role? Here's what you'll bring to the table:
+
+3-5 years of experience in backend development and distributed systems. Hands-on experiences in building scalable, high-throughput applications using robust architectural components such as messaging queues, caching layers, connection/resource pools, and event-driven asynchronous processing.
+Proven track record of contributing to the design and implementation of state-of-the-art software architectures, with a focus on clean code, design patterns, and maintainability for large-scale enterprise environments.
+Deep understanding of the software engineering fundamentals required to build frameworks for AI.
+Solid grasp of the underlying principles of document processing, vectorization, semantic search, and the architecture of Retrieval-Augmented Generation (RAG) pipelines.
+Strong communication skills with the ability to collaborate with tech leads, product teams, dedicated DevOps engineers, and stakeholders across multiple departments.
+Bonus points for:
+
+Knowledge of LLM observability, telemetry, tracing, and monitoring paradigms for production environments.
+Conceptual understanding of modern infrastructure ecosystems (e.g., Infrastructure as Code, container orchestration, GitOps, and automated deployment pipelines) to effectively collaborate with our DevOps team.
+Experience integrating complex third-party SaaS APIs.
+Ready to join the revolution? We offer:
+
+A competitive compensation and benefits package.
+The opportunity to make a real impact on a global scale.
+A dynamic and supportive work environment that values your contributions.
+Continuous learning and professional development opportunities to propel your career forward.
+Show us what you've got! Submit your resume, cover letter, and any relevant portfolio links showcasing your AI and automation expertise.
+
+Infomineo: Where brilliant minds meet to shape the future of business.

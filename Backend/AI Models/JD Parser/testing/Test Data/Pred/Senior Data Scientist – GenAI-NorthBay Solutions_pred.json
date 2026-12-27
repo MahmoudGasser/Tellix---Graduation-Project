@@ -1,0 +1,64 @@
+{
+  "job_title": "Senior Data Scientist – GenAI",
+  "seniority": "senior",
+  "required_skills": [
+    "prompt engineering",
+    "chain-of-thought techniques"
+  ],
+  "preferred_skills": [
+    "agile",
+    "scrum",
+    "communication"
+  ],
+  "required_tools_tech": [
+    "llms",
+    "llama",
+    "mistral",
+    "gpt",
+    "vector databases",
+    "langchain",
+    "langraph",
+    "python",
+    "tensorflow",
+    "pytorch",
+    "sql",
+    "postgresql",
+    "mysql",
+    "nosql",
+    "mongodb",
+    "rest api",
+    "microservices",
+    "aws sagemaker",
+    "lambda",
+    "azure ml",
+    "aws",
+    "azure",
+    "gcp",
+    "ci/cd",
+    "devops"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "build fine-tune and deploy large language models",
+    "implement agentic ai and multi-agent systems",
+    "design develop and deploy ai/ml models",
+    "work with vector databases and langchain",
+    "apply advanced prompt engineering techniques",
+    "deploy ai/ml models on cloud platforms",
+    "contribute to ci/cd pipelines and devops"
+  ],
+  "domain_keywords": [
+    "genai",
+    "ai",
+    "ml"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5-7 years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": [
+    "strong expertise in genai and ai/ml",
+    "proficient in python",
+    "hands-on experience with aws sagemaker"
+  ]
+}

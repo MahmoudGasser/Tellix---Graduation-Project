@@ -1,0 +1,53 @@
+{
+  "job_title": "Network & Voice Engineer",
+  "seniority": "",
+  "required_skills": [
+    "Cisco & Avaya IP Telephony",
+    "VoIP",
+    "Contact Center solutions",
+    "Microsoft Teams Voice",
+    "VMware",
+    "UCS",
+    "HyperFlex",
+    "billing systems"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Cisco Call Manager",
+    "Avaya UCCX",
+    "CUC",
+    "Avaya ACM/SMGR/SM",
+    "SIP",
+    "SBC (CUBE/Ribbon)",
+    "media gateways",
+    "Contact Center solutions",
+    "Microsoft Teams Voice",
+    "Cisco Expressway (MRA/B2B)",
+    "WebEx",
+    "VMware",
+    "UCS",
+    "HyperFlex",
+    "billing systems"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Manage Cisco & Avaya voice platforms",
+    "Configure & troubleshoot VoIP, SIP, SBC (CUBE/Ribbon)",
+    "Handle Contact Center solutions",
+    "Design call flows, routing, voicemail",
+    "Ensure system security",
+    "Collaborate with vendors & stakeholders",
+    "Support VMware, UCS, HyperFlex, and billing systems"
+  ],
+  "domain_keywords": [
+    "networking",
+    "voice engineering",
+    "IP telephony",
+    "contact center"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "Permanent",
+  "location_type": "in person",
+  "must_have_phrases": []
+}

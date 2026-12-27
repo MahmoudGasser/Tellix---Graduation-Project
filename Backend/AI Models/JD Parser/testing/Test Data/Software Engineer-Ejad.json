@@ -1,0 +1,15 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": ["communication", "english language"],
+  "preferred_skills": ["software design process", "development life cycle"],
+  "required_tools_tech": ["embedded c", "micro-controllers", "peripherals"],
+  "preferred_tools_tech": ["autosar", "rtos", "automotive buses"],
+  "responsibilities": ["contribute in embedded software development", "contribute in embedded software testing", "design application software components", "implement application software components", "test application software components", "analyze software requirements", "develop software solutions", "configure autosar bsw", "integrate autosar bsw", "analyze customer issues", "maintain existing software implementations", "communicate with team members and management"],
+  "domain_keywords": ["automotive", "embedded software"],
+  "education_requirements": ["bachelor's degree", "communication engineering", "electronics engineering", "computer engineering"],
+  "years_experience_required": "0-3 years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

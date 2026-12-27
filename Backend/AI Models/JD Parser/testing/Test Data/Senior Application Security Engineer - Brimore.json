@@ -1,0 +1,15 @@
+{
+  "job_title": "senior application security engineer",
+  "seniority": "senior",
+  "required_skills": ["secure web application design", "vulnerability assessment", "threat modeling", "code validation", "remediation procedures", "secure software development lifecycle", "devsecops", "cloud services security", "oscp", "gwapt", "comptia pentest+"],
+  "preferred_skills": ["containerization security practices"],
+  "required_tools_tech": ["owasp", "ci/cd", "metasploit", "burpsuite", "static analysis", "dynamic analysis"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["execute security testing", "automate application scanning", "validate security issues", "recommend remediation procedures", "collaborate on threat modeling", "ensure security conformity", "support internal audit controls"],
+  "domain_keywords": ["social commerce", "application security"],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

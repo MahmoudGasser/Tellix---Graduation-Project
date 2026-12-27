@@ -1,0 +1,72 @@
+########## Visual Studio (IDE Configuration and User Files) ##########
+# User-specific files that should not be shared
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+########## Build Output (General) ##########
+# .NET
+bin/
+obj/
+out/
+publish/
+
+# Node/React
+build/
+dist/
+.cache/
+.next/
+.nuxt/
+coverage/
+
+########## .NET Artifacts ##########
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.db
+*.ldf
+*.ndf
+
+# Entity Framework Migrations cache
+*_MigrationBackup/
+
+########## Node / Frontend Dependencies and Caches ##########
+node_modules/
+# Dependency lock files MUST be committed, so they are removed from ignore list.
+# package-lock.json
+# yarn.lock
+
+########## Logs and Debug Files ##########
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+########## Environment Files (Secrets) ##########
+.env
+.env.*
+.env.local
+.env.production
+.env.development
+# You may want to also add .env.development.local, etc.
+
+########## IDE Configurations ##########
+# VS Code
+.vscode/
+.history/
+
+# JetBrains (Rider)
+.idea/
+
+########## Others ##########
+*.tmp
+*.temp
+*.swp
+*.DS_Store
+Thumbs.db

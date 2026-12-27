@@ -1,0 +1,13 @@
+cv:
+  name: "Thomas Davis"
+  location: ""
+  email: "thomas@gmail.com"
+  sections:
+    summary:
+      - "Product-minded engineer focused on generative AI and building LLM-powered applications. 15+ years of experience."
+    experience: []
+    technologies:
+      - label: "Languages"
+        details: ""
+      - label: "Software"
+        details: ""

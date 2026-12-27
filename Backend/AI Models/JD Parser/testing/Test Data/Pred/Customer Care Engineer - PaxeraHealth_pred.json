@@ -1,0 +1,59 @@
+{
+  "job_title": "Customer Care Engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "project coordination",
+    "clear communication",
+    "medical imaging workflows",
+    "healthcare data standards",
+    "integration",
+    "testing",
+    "enterprise imaging"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "english fluency",
+    "pacs",
+    "vna",
+    "dicom",
+    "hl7",
+    "ihe profiles",
+    "tcp/ip",
+    "ethernet",
+    "wan",
+    "ldap",
+    "active directory"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "deliver technical support",
+    "assist with software/hardware installation",
+    "respond to technical queries",
+    "diagnose and resolve issues",
+    "perform system checks/maintenance",
+    "provide user training",
+    "escalate complex issues",
+    "log support cases",
+    "coordinate with client teams"
+  ],
+  "domain_keywords": [
+    "healthcare"
+  ],
+  "education_requirements": [
+    "bachelor's degree in computer science or related field (or equivalent experience)"
+  ],
+  "years_experience_required": "0-2 years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "must be fluent in english",
+    "strong technical troubleshooting skills",
+    "clear communication with technical/non-technical users",
+    "familiarity with pacs/vna/imaging workflows",
+    "background in healthcare/enterprise imaging",
+    "networking knowledge (tcp/ip, etc.)",
+    "excellent communication skills (written, verbal, listening)"
+  ]
+}

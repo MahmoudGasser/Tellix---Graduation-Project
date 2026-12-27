@@ -1,0 +1,1322 @@
+{
+  "version": "0.2",
+  "updated": "2026-02-24",
+  "categories": {
+    "programming_languages": {
+      "python": [
+        "python",
+        "py"
+      ],
+      "javascript": [
+        "javascript",
+        "js",
+        "ecmascript"
+      ],
+      "typescript": [
+        "typescript",
+        "ts"
+      ],
+      "java": [
+        "java"
+      ],
+      "csharp": [
+        "c#",
+        "csharp",
+        "c sharp"
+      ],
+      "cplus": [
+        "c++",
+        "cpp",
+        "c plus plus"
+      ],
+      "golang": [
+        "go",
+        "golang"
+      ],
+      "php": [
+        "php"
+      ],
+      "ruby": [
+        "ruby"
+      ],
+      "swift": [
+        "swift"
+      ],
+      "kotlin": [
+        "kotlin"
+      ],
+      "r": [
+        "r",
+        "r language"
+      ],
+      "scala": [
+        "scala"
+      ],
+      "rust": [
+        "rust"
+      ],
+      "dart": [
+        "dart"
+      ],
+      "bash": [
+        "bash",
+        "shell",
+        "sh"
+      ],
+      "sql": [
+        "sql",
+        "structured query language"
+      ],
+      "matlab": [
+        "matlab"
+      ],
+      "perl": [
+        "perl"
+      ],
+      "lua": [
+        "lua"
+      ],
+      "objective_c": [
+        "objective-c",
+        "objective c",
+        "objc"
+      ],
+      "elixir": [
+        "elixir"
+      ],
+      "clojure": [
+        "clojure"
+      ],
+      "haskell": [
+        "haskell"
+      ],
+      "erlang": [
+        "erlang"
+      ],
+      "vbnet": [
+        "vb.net",
+        "vbnet"
+      ],
+      "powershell": [
+        "powershell"
+      ],
+      "groovy": [
+        "groovy"
+      ],
+      "assembly": [
+        "assembly",
+        "asm"
+      ],
+      "solidity": [
+        "solidity"
+      ],
+      "graphql": [
+        "graphql"
+      ]
+    },
+    "frameworks_frontend": {
+      "react": [
+        "react",
+        "reactjs",
+        "react.js"
+      ],
+      "angular": [
+        "angular",
+        "angularjs"
+      ],
+      "vue": [
+        "vue",
+        "vuejs",
+        "vue.js"
+      ],
+      "svelte": [
+        "svelte"
+      ],
+      "nextjs": [
+        "next.js",
+        "nextjs"
+      ],
+      "nuxt": [
+        "nuxt",
+        "nuxt.js"
+      ],
+      "gatsby": [
+        "gatsby"
+      ],
+      "remix": [
+        "remix"
+      ],
+      "jquery": [
+        "jquery"
+      ],
+      "tailwind": [
+        "tailwind",
+        "tailwindcss"
+      ],
+      "bootstrap": [
+        "bootstrap"
+      ],
+      "vite": [
+        "vite"
+      ],
+      "webpack": [
+        "webpack"
+      ],
+      "babel": [
+        "babel"
+      ],
+      "sass": [
+        "sass",
+        "scss"
+      ],
+      "less": [
+        "less"
+      ],
+      "storybook": [
+        "storybook"
+      ],
+      "chakra_ui": [
+        "chakra ui",
+        "chakra-ui"
+      ],
+      "mui": [
+        "material ui",
+        "mui",
+        "material-ui"
+      ],
+      "redux": [
+        "redux"
+      ],
+      "zustand": [
+        "zustand"
+      ],
+      "mobx": [
+        "mobx"
+      ],
+      "rxjs": [
+        "rxjs"
+      ],
+      "threejs": [
+        "three.js",
+        "threejs"
+      ],
+      "d3": [
+        "d3",
+        "d3.js"
+      ],
+      "webcomponents": [
+        "web components",
+        "webcomponents"
+      ],
+      "webgl": [
+        "webgl"
+      ]
+    },
+    "frameworks_backend": {
+      "nodejs": [
+        "node",
+        "nodejs",
+        "node.js"
+      ],
+      "express": [
+        "express",
+        "expressjs"
+      ],
+      "nestjs": [
+        "nestjs",
+        "nest.js"
+      ],
+      "django": [
+        "django"
+      ],
+      "flask": [
+        "flask"
+      ],
+      "fastapi": [
+        "fastapi"
+      ],
+      "spring": [
+        "spring",
+        "spring boot",
+        "springboot"
+      ],
+      "dotnet": [
+        ".net",
+        "dotnet",
+        "asp.net",
+        "aspnet"
+      ],
+      "laravel": [
+        "laravel"
+      ],
+      "rails": [
+        "rails",
+        "ruby on rails"
+      ],
+      "gin": [
+        "gin",
+        "gin-gonic"
+      ],
+      "fiber": [
+        "fiber"
+      ],
+      "phoenix": [
+        "phoenix"
+      ],
+      "grpc": [
+        "grpc"
+      ],
+      "koa": [
+        "koa",
+        "koajs"
+      ],
+      "hapi": [
+        "hapi"
+      ],
+      "fastify": [
+        "fastify"
+      ],
+      "micronaut": [
+        "micronaut"
+      ],
+      "quarkus": [
+        "quarkus"
+      ],
+      "strapi": [
+        "strapi"
+      ],
+      "prisma": [
+        "prisma"
+      ],
+      "typeorm": [
+        "typeorm"
+      ],
+      "sequelize": [
+        "sequelize"
+      ],
+      "graphql_server": [
+        "apollo",
+        "apollo server"
+      ]
+    },
+    "databases": {
+      "postgres": [
+        "postgres",
+        "postgresql"
+      ],
+      "mysql": [
+        "mysql"
+      ],
+      "sqlite": [
+        "sqlite"
+      ],
+      "mssql": [
+        "mssql",
+        "sql server",
+        "microsoft sql server"
+      ],
+      "oracle": [
+        "oracle",
+        "oracle db"
+      ],
+      "mongodb": [
+        "mongodb",
+        "mongo"
+      ],
+      "redis": [
+        "redis"
+      ],
+      "cassandra": [
+        "cassandra"
+      ],
+      "dynamodb": [
+        "dynamodb"
+      ],
+      "elasticsearch": [
+        "elasticsearch",
+        "elastic"
+      ],
+      "neo4j": [
+        "neo4j"
+      ],
+      "firebase": [
+        "firebase",
+        "firestore"
+      ],
+      "cosmosdb": [
+        "cosmos db",
+        "cosmosdb"
+      ],
+      "mariadb": [
+        "mariadb"
+      ],
+      "cockroachdb": [
+        "cockroachdb",
+        "cockroach db"
+      ],
+      "snowflake": [
+        "snowflake"
+      ],
+      "bigquery": [
+        "bigquery"
+      ],
+      "redshift": [
+        "redshift",
+        "amazon redshift"
+      ],
+      "clickhouse": [
+        "clickhouse"
+      ],
+      "timescaledb": [
+        "timescaledb"
+      ],
+      "influxdb": [
+        "influxdb"
+      ],
+      "couchdb": [
+        "couchdb"
+      ],
+      "realm": [
+        "realm"
+      ]
+    },
+    "data_ml": {
+      "pandas": [
+        "pandas"
+      ],
+      "numpy": [
+        "numpy"
+      ],
+      "scikit_learn": [
+        "scikit-learn",
+        "sklearn"
+      ],
+      "tensorflow": [
+        "tensorflow",
+        "tf"
+      ],
+      "pytorch": [
+        "pytorch",
+        "torch"
+      ],
+      "keras": [
+        "keras"
+      ],
+      "spark": [
+        "spark",
+        "pyspark"
+      ],
+      "hadoop": [
+        "hadoop"
+      ],
+      "airflow": [
+        "airflow"
+      ],
+      "dbt": [
+        "dbt"
+      ],
+      "databricks": [
+        "databricks"
+      ],
+      "mlflow": [
+        "mlflow"
+      ],
+      "xgboost": [
+        "xgboost"
+      ],
+      "lightgbm": [
+        "lightgbm"
+      ],
+      "catboost": [
+        "catboost"
+      ],
+      "opencv": [
+        "opencv"
+      ],
+      "nltk": [
+        "nltk"
+      ],
+      "spacy": [
+        "spacy"
+      ],
+      "huggingface": [
+        "huggingface",
+        "transformers"
+      ],
+      "langchain": [
+        "langchain"
+      ],
+      "llama_index": [
+        "llamaindex",
+        "llama index"
+      ],
+      "openai_api": [
+        "openai api",
+        "openai",
+        "gpt"
+      ],
+      "vector_db": [
+        "vector database",
+        "vector db"
+      ],
+      "faiss": [
+        "faiss"
+      ],
+      "pinecone": [
+        "pinecone"
+      ],
+      "weaviate": [
+        "weaviate"
+      ],
+      "milvus": [
+        "milvus"
+      ],
+      "kafka": [
+        "kafka"
+      ],
+      "pulsar": [
+        "pulsar"
+      ],
+      "rabbitmq": [
+        "rabbitmq"
+      ],
+      "beam": [
+        "apache beam",
+        "beam"
+      ],
+      "flink": [
+        "flink",
+        "apache flink"
+      ],
+      "presto": [
+        "presto"
+      ],
+      "trino": [
+        "trino"
+      ],
+      "tableau": [
+        "tableau"
+      ],
+      "powerbi": [
+        "power bi",
+        "powerbi"
+      ],
+      "looker": [
+        "looker"
+      ],
+      "superset": [
+        "superset",
+        "apache superset"
+      ],
+      "metabase": [
+        "metabase"
+      ]
+    },
+    "cloud_devops": {
+      "aws": [
+        "aws",
+        "amazon web services"
+      ],
+      "azure": [
+        "azure",
+        "microsoft azure"
+      ],
+      "gcp": [
+        "gcp",
+        "google cloud",
+        "google cloud platform"
+      ],
+      "docker": [
+        "docker"
+      ],
+      "kubernetes": [
+        "kubernetes",
+        "k8s"
+      ],
+      "terraform": [
+        "terraform"
+      ],
+      "ansible": [
+        "ansible"
+      ],
+      "jenkins": [
+        "jenkins"
+      ],
+      "github_actions": [
+        "github actions",
+        "gh actions"
+      ],
+      "gitlab_ci": [
+        "gitlab ci",
+        "gitlab-ci"
+      ],
+      "circleci": [
+        "circleci"
+      ],
+      "linux": [
+        "linux"
+      ],
+      "prometheus": [
+        "prometheus"
+      ],
+      "grafana": [
+        "grafana"
+      ],
+      "nginx": [
+        "nginx"
+      ],
+      "serverless": [
+        "serverless",
+        "aws lambda",
+        "lambda"
+      ],
+      "helm": [
+        "helm"
+      ],
+      "istio": [
+        "istio"
+      ],
+      "argo_cd": [
+        "argo cd",
+        "argocd"
+      ],
+      "consul": [
+        "consul"
+      ],
+      "vault": [
+        "vault",
+        "hashicorp vault"
+      ],
+      "packer": [
+        "packer"
+      ],
+      "vagrant": [
+        "vagrant"
+      ],
+      "cloudformation": [
+        "cloudformation",
+        "aws cloudformation"
+      ],
+      "ci_cd": [
+        "ci/cd",
+        "cicd",
+        "continuous integration",
+        "continuous delivery"
+      ],
+      "sre": [
+        "sre",
+        "site reliability engineering"
+      ],
+      "devops": [
+        "devops"
+      ]
+    },
+    "testing_quality": {
+      "pytest": [
+        "pytest"
+      ],
+      "unittest": [
+        "unittest"
+      ],
+      "jest": [
+        "jest"
+      ],
+      "mocha": [
+        "mocha"
+      ],
+      "cypress": [
+        "cypress"
+      ],
+      "playwright": [
+        "playwright"
+      ],
+      "selenium": [
+        "selenium"
+      ],
+      "junit": [
+        "junit"
+      ],
+      "nunit": [
+        "nunit"
+      ],
+      "xunit": [
+        "xunit"
+      ],
+      "postman": [
+        "postman"
+      ],
+      "swagger": [
+        "swagger",
+        "openapi"
+      ],
+      "k6": [
+        "k6"
+      ],
+      "gatling": [
+        "gatling"
+      ],
+      "locust": [
+        "locust"
+      ],
+      "cucumber": [
+        "cucumber"
+      ],
+      "playwright_test": [
+        "@playwright/test",
+        "playwright test"
+      ],
+      "storybook_test": [
+        "storybook testing",
+        "storybook"
+      ],
+      "sonarqube": [
+        "sonarqube",
+        "sonar"
+      ],
+      "codecov": [
+        "codecov"
+      ]
+    },
+    "mobile": {
+      "android": [
+        "android"
+      ],
+      "ios": [
+        "ios"
+      ],
+      "react_native": [
+        "react native",
+        "reactnative"
+      ],
+      "flutter": [
+        "flutter"
+      ],
+      "xamarin": [
+        "xamarin"
+      ],
+      "swiftui": [
+        "swiftui"
+      ],
+      "jetpack_compose": [
+        "jetpack compose",
+        "compose"
+      ],
+      "cordova": [
+        "cordova",
+        "phonegap"
+      ],
+      "ionic": [
+        "ionic"
+      ],
+      "expo": [
+        "expo"
+      ],
+      "kmm": [
+        "kmm",
+        "kotlin multiplatform"
+      ],
+      "realm": [
+        "realm"
+      ]
+    },
+    "security": {
+      "oauth": [
+        "oauth",
+        "oauth2"
+      ],
+      "jwt": [
+        "jwt",
+        "json web token"
+      ],
+      "sso": [
+        "sso",
+        "single sign on"
+      ],
+      "owasp": [
+        "owasp"
+      ],
+      "pentest": [
+        "penetration testing",
+        "pentest"
+      ],
+      "siem": [
+        "siem"
+      ],
+      "soc": [
+        "soc"
+      ],
+      "iam": [
+        "iam",
+        "identity and access management"
+      ],
+      "tls": [
+        "tls",
+        "ssl"
+      ],
+      "zero_trust": [
+        "zero trust",
+        "zerotrust"
+      ],
+      "edr": [
+        "edr",
+        "endpoint detection and response"
+      ],
+      "ids_ips": [
+        "ids",
+        "ips",
+        "intrusion detection",
+        "intrusion prevention"
+      ]
+    },
+    "product_project": {
+      "agile": [
+        "agile"
+      ],
+      "scrum": [
+        "scrum"
+      ],
+      "kanban": [
+        "kanban"
+      ],
+      "jira": [
+        "jira"
+      ],
+      "confluence": [
+        "confluence"
+      ],
+      "product_management": [
+        "product management",
+        "product manager"
+      ],
+      "user_stories": [
+        "user stories",
+        "user story"
+      ],
+      "roadmap": [
+        "roadmap",
+        "product roadmap"
+      ],
+      "okr": [
+        "okr",
+        "objectives and key results"
+      ],
+      "kpi": [
+        "kpi",
+        "key performance indicator"
+      ],
+      "stakeholder": [
+        "stakeholder management",
+        "stakeholders"
+      ],
+      "requirements": [
+        "requirements gathering",
+        "requirements"
+      ],
+      "backlog": [
+        "backlog",
+        "product backlog"
+      ]
+    },
+    "design": {
+      "figma": [
+        "figma"
+      ],
+      "sketch": [
+        "sketch"
+      ],
+      "adobe_xd": [
+        "adobe xd",
+        "xd"
+      ],
+      "illustrator": [
+        "illustrator",
+        "adobe illustrator"
+      ],
+      "photoshop": [
+        "photoshop",
+        "adobe photoshop"
+      ],
+      "ux": [
+        "ux",
+        "user experience"
+      ],
+      "ui": [
+        "ui",
+        "user interface"
+      ],
+      "wireframing": [
+        "wireframe",
+        "wireframing"
+      ],
+      "prototyping": [
+        "prototype",
+        "prototyping"
+      ],
+      "design_system": [
+        "design system",
+        "design systems"
+      ],
+      "accessibility": [
+        "accessibility",
+        "a11y"
+      ]
+    },
+    "languages_human": {
+      "english": [
+        "english"
+      ],
+      "arabic": [
+        "arabic"
+      ],
+      "french": [
+        "french"
+      ],
+      "german": [
+        "german"
+      ],
+      "spanish": [
+        "spanish"
+      ],
+      "italian": [
+        "italian"
+      ],
+      "chinese": [
+        "chinese",
+        "mandarin"
+      ],
+      "japanese": [
+        "japanese"
+      ],
+      "korean": [
+        "korean"
+      ],
+      "hindi": [
+        "hindi"
+      ],
+      "portuguese": [
+        "portuguese"
+      ],
+      "russian": [
+        "russian"
+      ],
+      "turkish": [
+        "turkish"
+      ],
+      "urdu": [
+        "urdu"
+      ],
+      "dutch": [
+        "dutch"
+      ],
+      "swedish": [
+        "swedish"
+      ],
+      "norwegian": [
+        "norwegian"
+      ],
+      "polish": [
+        "polish"
+      ]
+    },
+    "sales": {
+      "sales": [
+        "sales"
+      ],
+      "account_management": [
+        "account management",
+        "account manager"
+      ],
+      "business_development": [
+        "business development",
+        "bd"
+      ],
+      "lead_generation": [
+        "lead generation",
+        "prospecting"
+      ],
+      "crm": [
+        "crm",
+        "salesforce",
+        "hubspot",
+        "zoho"
+      ],
+      "pipeline_management": [
+        "pipeline management",
+        "sales pipeline"
+      ],
+      "negotiation": [
+        "negotiation",
+        "negotiating"
+      ],
+      "closing": [
+        "closing",
+        "close deals"
+      ],
+      "cold_calling": [
+        "cold calling",
+        "cold outreach"
+      ],
+      "territory_management": [
+        "territory management"
+      ],
+      "forecasting": [
+        "sales forecasting",
+        "forecasting"
+      ],
+      "quoting": [
+        "quoting",
+        "proposal",
+        "proposals"
+      ]
+    },
+    "marketing": {
+      "marketing": [
+        "marketing"
+      ],
+      "digital_marketing": [
+        "digital marketing"
+      ],
+      "content_marketing": [
+        "content marketing"
+      ],
+      "seo": [
+        "seo",
+        "search engine optimization"
+      ],
+      "sem": [
+        "sem",
+        "search engine marketing"
+      ],
+      "email_marketing": [
+        "email marketing",
+        "email campaigns"
+      ],
+      "social_media": [
+        "social media",
+        "social media marketing"
+      ],
+      "paid_ads": [
+        "paid ads",
+        "paid advertising",
+        "ppc"
+      ],
+      "brand_management": [
+        "brand management",
+        "brand strategy"
+      ],
+      "analytics_marketing": [
+        "marketing analytics",
+        "campaign analytics"
+      ],
+      "copywriting": [
+        "copywriting",
+        "copywriter"
+      ],
+      "market_research": [
+        "market research",
+        "consumer research"
+      ],
+      "events_marketing": [
+        "event marketing",
+        "events"
+      ]
+    },
+    "customer_success": {
+      "customer_success": [
+        "customer success",
+        "customer success manager",
+        "csm"
+      ],
+      "customer_support": [
+        "customer support",
+        "support specialist"
+      ],
+      "account_health": [
+        "account health"
+      ],
+      "renewals": [
+        "renewals"
+      ],
+      "upsell_cross_sell": [
+        "upsell",
+        "cross-sell",
+        "cross sell"
+      ],
+      "onboarding": [
+        "onboarding",
+        "client onboarding"
+      ],
+      "retention": [
+        "retention",
+        "churn"
+      ],
+      "nps": [
+        "nps",
+        "net promoter score"
+      ],
+      "csat": [
+        "csat",
+        "customer satisfaction"
+      ]
+    },
+    "hr_people": {
+      "human_resources": [
+        "human resources",
+        "hr"
+      ],
+      "recruiting": [
+        "recruiting",
+        "recruitment",
+        "talent acquisition"
+      ],
+      "employee_relations": [
+        "employee relations"
+      ],
+      "performance_management": [
+        "performance management"
+      ],
+      "compensation_benefits": [
+        "compensation",
+        "benefits"
+      ],
+      "payroll": [
+        "payroll"
+      ],
+      "training_development": [
+        "training",
+        "learning and development",
+        "l&d"
+      ],
+      "hris": [
+        "hris",
+        "workday",
+        "bamboohr",
+        "adp"
+      ],
+      "compliance_hr": [
+        "hr compliance",
+        "labor law"
+      ]
+    },
+    "finance_accounting": {
+      "accounting": [
+        "accounting",
+        "accountant"
+      ],
+      "bookkeeping": [
+        "bookkeeping",
+        "bookkeeper"
+      ],
+      "financial_analysis": [
+        "financial analysis",
+        "financial analyst"
+      ],
+      "fp_a": [
+        "fp&a",
+        "financial planning",
+        "budgeting"
+      ],
+      "audit": [
+        "audit",
+        "auditing"
+      ],
+      "tax": [
+        "tax",
+        "taxation"
+      ],
+      "ap_ar": [
+        "accounts payable",
+        "accounts receivable",
+        "ap",
+        "ar"
+      ],
+      "reconciliation": [
+        "reconciliation",
+        "reconcile"
+      ],
+      "financial_reporting": [
+        "financial reporting",
+        "reporting"
+      ]
+    },
+    "operations": {
+      "operations": [
+        "operations",
+        "ops"
+      ],
+      "process_improvement": [
+        "process improvement",
+        "continuous improvement"
+      ],
+      "project_management_ops": [
+        "project management",
+        "project manager"
+      ],
+      "vendor_management": [
+        "vendor management",
+        "suppliers"
+      ],
+      "inventory_management": [
+        "inventory management"
+      ],
+      "quality_assurance_ops": [
+        "quality assurance",
+        "qa"
+      ],
+      "logistics": [
+        "logistics"
+      ],
+      "scheduling": [
+        "scheduling"
+      ],
+      "kpi_tracking": [
+        "kpi",
+        "metrics"
+      ]
+    },
+    "legal": {
+      "legal": [
+        "legal"
+      ],
+      "contract_review": [
+        "contract review",
+        "contracts"
+      ],
+      "compliance_legal": [
+        "compliance",
+        "regulatory"
+      ],
+      "privacy": [
+        "privacy",
+        "gdpr"
+      ],
+      "paralegal": [
+        "paralegal"
+      ]
+    },
+    "supply_chain": {
+      "supply_chain": [
+        "supply chain"
+      ],
+      "procurement": [
+        "procurement",
+        "purchasing"
+      ],
+      "sourcing": [
+        "sourcing"
+      ],
+      "inventory_control": [
+        "inventory control"
+      ],
+      "demand_planning": [
+        "demand planning"
+      ],
+      "warehouse": [
+        "warehouse",
+        "warehousing"
+      ],
+      "shipping": [
+        "shipping",
+        "freight"
+      ]
+    },
+    "healthcare": {
+      "nursing": [
+        "nursing",
+        "nurse"
+      ],
+      "patient_care": [
+        "patient care"
+      ],
+      "clinical": [
+        "clinical"
+      ],
+      "medical_assistant": [
+        "medical assistant"
+      ],
+      "therapy": [
+        "therapy",
+        "therapist"
+      ],
+      "emr": [
+        "emr",
+        "ehr"
+      ],
+      "pharmacy": [
+        "pharmacy",
+        "pharmacist"
+      ]
+    },
+    "education": {
+      "teaching": [
+        "teaching",
+        "teacher",
+        "instruction"
+      ],
+      "curriculum": [
+        "curriculum",
+        "lesson planning"
+      ],
+      "classroom_management": [
+        "classroom management"
+      ],
+      "student_assessment": [
+        "student assessment",
+        "grading"
+      ],
+      "special_education": [
+        "special education"
+      ]
+    },
+    "administrative": {
+      "administrative_assistant": [
+        "administrative assistant",
+        "admin assistant"
+      ],
+      "office_management": [
+        "office management",
+        "office manager"
+      ],
+      "data_entry": [
+        "data entry"
+      ],
+      "scheduling_admin": [
+        "scheduling",
+        "calendar management"
+      ],
+      "documentation": [
+        "documentation",
+        "filing"
+      ],
+      "customer_service": [
+        "customer service"
+      ]
+    },
+    "retail_hospitality": {
+      "retail": [
+        "retail"
+      ],
+      "cash_handling": [
+        "cash handling"
+      ],
+      "merchandising": [
+        "merchandising"
+      ],
+      "store_management": [
+        "store management",
+        "store manager"
+      ],
+      "hospitality": [
+        "hospitality"
+      ],
+      "front_desk": [
+        "front desk",
+        "reception"
+      ],
+      "food_beverage": [
+        "food and beverage",
+        "f&b"
+      ]
+    }
+  }
+}

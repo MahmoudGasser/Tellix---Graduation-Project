@@ -1,0 +1,41 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "network troubleshooting",
+    "security protocols"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "firewalls",
+    "network equipment",
+    "virtualization technologies"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "manage infrastructure",
+    "monitor system performance",
+   
+    "collaborate with IT teams"
+  ],
+  "domain_keywords": [
+    "infrastructure management",
+    "networking",
+    "security"
+  ],
+  "education_requirements": [
+    "information technology",
+    "computer science",
+    "related field"
+  ],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    
+    "solid understanding of security protocols and best practices",
+    "ability to work independently and within a team",
+    "strong communication and interpersonal skills",
+    "high attention to detail and ability to manage multiple tasks"
+  ]
+}

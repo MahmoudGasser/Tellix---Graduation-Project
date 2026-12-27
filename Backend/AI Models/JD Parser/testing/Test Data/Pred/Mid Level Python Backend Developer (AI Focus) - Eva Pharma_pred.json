@@ -1,0 +1,45 @@
+{
+  "job_title": "Mid Level Python Backend Developer (AI Focus)",
+  "seniority": "mid",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "python",
+    "sql",
+    "fastapi",
+    "django",
+    "flask",
+    "postgre",
+    "sql server",
+    "docker",
+    "git"
+  ],
+  "responsibilities": [
+    "backend development",
+    "ai model integration",
+    "database management",
+    "code quality & debugging",
+    "collaboration & continuous learning"
+  ],
+  "domain_keywords": [
+    "pharmaceutical"
+  ],
+  "education_requirements": [
+    "computer science",
+    "software engineering",
+    "related field"
+  ],
+  "years_experience_required": ">2 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in python",
+    "working knowledge of sql",
+    "familiarity with modern web frameworks",
+    "understanding of cloud concepts",
+    "experience with version control"
+  ]
+}

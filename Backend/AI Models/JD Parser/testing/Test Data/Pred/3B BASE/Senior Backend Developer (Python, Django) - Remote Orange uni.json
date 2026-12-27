@@ -1,0 +1,31 @@
+{
+  "job_title": "Senior Python Backend Developer",
+  "seniority": "Senior",
+  "required_skills": [
+    "Python",
+    "Django framework"
+
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Python",
+    "Django",
+    "Django REST Framework",
+    "AWS",
+    "django-channels",
+    "CKEditor",
+    "image-cropping",
+    "sortable2",
+    "PDF",
+    "image-processing (e.g., PyMuPDF, Pillow, heif-image-plugin)"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Create scalable services",
+    "Ensure top-notch web security and user experience",
+    "Use PostgreSQL (database)",
+    "Use Django, Django REST Framework (framework)",
+    "Use Django ORM models (relational)",
+    "Use RESTful API"
+  ]
+}

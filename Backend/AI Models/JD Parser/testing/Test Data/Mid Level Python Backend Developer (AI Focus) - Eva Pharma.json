@@ -1,0 +1,15 @@
+{
+  "job_title": "mid level python backend developer",
+  "seniority": "mid level",
+  "required_skills": ["problem solving", "logical thinking", "communication skills", "eagerness to learn", "proactive mindset"],
+  "preferred_skills": [],
+  "required_tools_tech": ["python", "sql", "fastapi", "django", "flask", "postgresql", "sql server", "nosql", "azure", "aws", "docker", "git", "restful apis", "microservices", "langchain", "rag", "llms"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["develop restful apis", "maintain microservices", "expose ml models", "support rag architectures", "write sql queries", "maintain data schemas", "write clean code", "troubleshoot issues", "collaborate with teams", "integrate features", "learn emerging technologies"],
+  "domain_keywords": ["pharmaceutical", "healthcare", "ai", "machine learning", "genai"],
+  "education_requirements": ["bachelor's degree computer science", "bachelor's degree software engineering"],
+  "years_experience_required": "2+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

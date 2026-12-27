@@ -1,0 +1,59 @@
+{
+  "job_title": "Software Engineer",
+  "seniority": "",
+  "required_skills": [
+    "object-oriented programming",
+    "software development principles",
+    "microservice architecture",
+    "unit testing",
+    "integration testing",
+    "api testing"
+  ],
+  "preferred_skills": [
+    "immutable infrastructure",
+    "infrastructure automation",
+    "provisioning tools",
+    "loan management systems",
+    "core banking systems"
+  ],
+  "required_tools_tech": [
+    "typescript",
+    "rest api",
+    "sql",
+    "nosql",
+    "mongodb",
+    "couchbase",
+    "postgresql",
+    "redis"
+  ],
+  "preferred_tools_tech": [
+    "azure",
+    "aws",
+    "bash",
+    "shell",
+    "docker",
+    "kubernetes"
+  ],
+  "responsibilities": [
+    "responsible for system build and functionality",
+    "integrate application with required systems",
+    "provide clean and easy to use apis",
+    "ensure application performance and scalability",
+    "write clean modern apis",
+    "contribute to company culture"
+  ],
+  "domain_keywords": [
+    "fintech",
+    "buy now pay later"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "",
+  "location_type": "onsite",
+  "must_have_phrases": [
+    "expertise particularly in typescript",
+    "deep knowledge of object-oriented programming",
+    "significant experience writing restful api services",
+    "excellent knowledge of relational/non-relational db"
+  ]
+}

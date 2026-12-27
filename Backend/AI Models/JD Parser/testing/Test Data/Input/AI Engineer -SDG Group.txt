@@ -1,0 +1,122 @@
+Full job description
+Transform the Future with SDG: Global Leaders in Data & AI
+
+SDG Group boasts a robust AI capability with over 200 multidisciplinary experts, including
+
+Industry & Business Domain experts, Business Scientist, AI architects & AI Engineers, AI R&D
+
+and AI Compliance & Governance Experts.
+
+With proven experience across 70+ clients and 100+ use cases, we deliver AI solutions tailored
+
+to diverse industries. Our unique IP includes over 50 technology accelerators, frameworks, and
+
+tools to fast-track AI implementation. Through SDG iLabs, we drive innovation by experimenting
+
+with emerging AI trends. We have strong alliances with major AI hyperscalers like Microsoft,
+
+Google, and AWS, and are recognised globally as a top leader in data and AI services. Our
+
+2000+ consultants ensure businesses are AI-ready.
+
+Join SDG and be part of something extraordinary! Experience what it truly means to be an
+
+expert in Artificial Intelligence. If you're seeking to join a team fully specialised in Data,
+
+Analytics, and AI, we can't wait to meet you.
+
+What You’ll Be Doing
+
+Develop AI Solutions: Engage in the full cycle of AI solution development, from identifying
+business objectives and challenges to building production-ready systems, including the use of
+
+Generative AI and large language models (LLMs).
+
+Industrialise Machine Learning Systems: Lead machine learning system industrialisation
+initiatives using MLOps practices to ensure scalability and reliability across both traditional ML
+
+and advanced Generative AI architectures.
+
+Build Advanced Analytics Platforms: Design and implement advanced analytics platforms
+and cloud-based systems to support large-scale data science operations, incorporating
+
+capabilities for agentic AI workflows and reusable LLM components.
+
+Leverage Cloud Tools: Learn, train, and utilise a variety of cloud-based tools and platforms
+to develop and deploy data science, MLOps, and LLM-powered solutions effectively. Leverage
+
+APIs and SDKs from providers such as OpenAI, Gemini (Google), and Claude (Anthropic).
+
+What We Look For
+
+Educational Background: Degree in Computer Engineering, Telecommunications
+Engineering, or related technical disciplines in software engineering.
+
+Experience: Minimum of 4 years as a machine learning engineer or similar role, with hands-
+on expertise in building and deploying AI and ML solutions, including real-world applications of
+
+LLMs and generative AI techniques.
+
+Data Science Knowledge: Solid understanding of data science fundamentals, solution
+lifecycle, and MLOps practices, with additional experience applying multi-component and
+
+agentic AI patterns.
+
+Technical Proficiency: Proficient in software development and implementation of AI/ML
+systems using cutting-edge technologies such as Python, R, Docker, Kubernetes. Familiarity
+
+with modern LLM frameworks such as LangGraph and Pydantic, and tools like Azure
+
+Databricks, MLflow, Google Vertex AI, and cloud-native LLM hosting and tuning platforms.
+
+Highly Valued Requirements
+
+Consulting Experience: Prior work in data & analytics consulting or similar domains,
+including delivering AI/ML or LLM-based solutions to clients.
+
+Data Engineering Background: Experience in other data value chain roles, particularly data
+engineering, with awareness of the implications for generative and predictive model
+
+performance.
+
+Cloud Expertise: Hands-on experience with cloud-based technologies for infrastructure, data
+pipelines, and monitoring AI/ML and LLM-based systems across platforms such as Azure, AWS,
+
+and GCP.
+
+Certifications: Relevant certifications in ML system development and cloud-based AI
+platforms (e.g., Azure AI Engineer Associate, AWS Machine Learning Speciality, Google Cloud
+
+ML Engineer), including training in the use of LLMs and generative AI.
+
+About the Company and the Role
+
+SDG Group is a global consulting firm, fully dedicated to Data, Analytics, and AI solutions. We
+
+offer end-to-end support across the entire data value chain, providing tailored career paths for
+
+those who wish to excel in the world of data. You’ll have the chance to work on impactful
+
+projects with industry leaders, helping to drive real change.
+
+We're looking for problem solvers, innovators, and team players who are ready to join our
+
+mission to further expand our reach. You'll have access to a diverse array of cutting-edge
+
+technologies, applying them to solve complex challenges across various industries and
+
+business contexts.
+
+At SDG, your growth is our priority. We’ll create customized career plans that enable you to
+
+advance independently and in collaboration with your peers. You’ll find opportunities for
+
+continuous learning and development, as well as the chance to face new challenges,
+
+maximizing the potential of artificial intelligence for both SDG Group and our clients.
+
+If you value inclusivity and want to be part of a culture where you can truly be yourself, we want
+
+you on our team.
+
+Be a part of the future of AI—join us today and help shape the next big breakthrough!

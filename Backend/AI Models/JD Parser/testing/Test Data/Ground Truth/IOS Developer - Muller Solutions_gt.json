@@ -1,0 +1,55 @@
+{
+  "job_title": "iOS Developer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "teamwork",
+    "attention to detail",
+    "offline storage",
+    "threading",
+    "performance tuning"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "swift",
+    "objective-c",
+    "rest api",
+    "git",
+    "xcode",
+    "uikit",
+    "core data",
+    "core animation",
+    "cocoapods",
+    "swift package manager"
+  ],
+  "preferred_tools_tech": [
+    "github",
+    "firebase",
+    "crashlytics",
+    "ci/cd"
+  ],
+  "responsibilities": [
+    "build scalable high-performing ios applications",
+    "collaborate with cross-functional teams",
+    "write clean modular and reusable code",
+    "implement third-party apis frameworks and sdks",
+    "perform code reviews",
+    "work with apple's human interface guidelines",
+    "troubleshoot and debug application performance",
+    "continuously research and implement new"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bachelor's degree in computer science",
+    "bachelor's degree in software engineering"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "proven experience in ios development",
+    "strong understanding of apple's design principles",
+    "proficiency in swift, xcode, and ios frameworks"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "name": "John Anderson",
+    "photo": "https://s3.amazonaws.com/uifaces/faces/twitter/jsa/128.jpg",
+    "contact": {
+      "phone": "+34 123 456 789",
+      "email": "j.anderson@gmail.com",
+      "website": "janderson.com",
+      "location": "Los Angeles, CA"
+    },
+    "presentation": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus euismod congue nisi, nec consequat quam. In consectetur faucibus turpis eget laoreet. Sed nec imperdiet purus.",
+    "social": {
+      "twitter": "@janderson",
+      "dribbble": "janderson",
+      "codepen": "janderson"
+    }
+  },
+  "experience": [
+    {
+      "company": "Company name",
+      "time": "Nov 2012 - Present",
+      "title": "Front End Developer",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a elit facilisis, adipiscing leo in, dignissim magna."
+    },
+    {
+      "company": "Company name",
+      "time": "Nov 2010 - Present",
+      "title": "Freelance, Web Designer / Web Developer",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a elit facilisis, adipiscing leo in, dignissim magna."
+    },
+    {
+      "company": "Company name",
+      "time": "Nov 2009 - Nov 2010",
+      "title": "Web Designer",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a elit facilisis, adipiscing leo in, dignissim magna."
+    }
+  ],
+  "skills": [
+    "HTML / HTML5",
+    "CSS / CSS3 / SASS / LESS",
+    "Javascript",
+    "Jquery",
+    "Wordpress",
+    "Photoshop"
+  ],
+  "hobbies": [
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a elit facilisis, adipiscing leo in, dignissim magna.",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce a elit facilisis, adipiscing leo in, dignissim magna."
+  ]
+}

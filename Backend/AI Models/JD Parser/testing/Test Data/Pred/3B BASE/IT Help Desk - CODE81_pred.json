@@ -1,0 +1,45 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "java/j2ee",
+    "reactjs",
+    "spring boot",
+    "oracle 19c",
+    "weblogic application server",
+    "apache tomcat"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "advising systematic know-how",
+    "checking systems and equipment",
+    "fixing systems and equipment problems",
+    "setting up peripherals",
+    "checking Wi-Fi performance",
+    "managing routine preventive procedures",
+    "monitoring network security",
+    "analyzing and resolving faults",
+    "monitoring network environments",
+    "updating process, procedure, and other documentation",
+    "mapping client's requirements",
+    "designing, deploying, maintaining, and improving IT service delivery processes",
+    "ensuring adherence to SLA",
+    "monitoring and tracking IT assets"
+  ],
+  "domain_keywords": [
+    "technology"
+  ],
+  "education_requirements": [
+    "bachelor of computer engineering or equivalent"
+  ],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

@@ -1,0 +1,46 @@
+{
+  "job_title": "Machine Learning Engineer",
+  "seniority": "Senior",
+  "required_skills": [
+    "Python",
+    "R",
+    "Docker",
+    "Kubernetes",
+    "LangGraph",
+    "Pydantic",
+    "Azure Databricks",
+    "MLflow",
+    "Google Vertex AI",
+    "cloud-native LLM hosting and tuning platforms"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "OpenAI",
+    "Gemini",
+    "Anthropic"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Develop AI Solutions",
+    "Industrialise Machine Learning Systems",
+    "Build Advanced Analytics Platforms",
+    "Leverage Cloud Tools",
+    "Collaborate with multidisciplinary teams"
+  ],
+  "domain_keywords": [
+    "data",
+    "analytics",
+    "AI",
+    "machine learning",
+    "MLOps"
+  ],
+  "education_requirements": [
+    "Degree in Computer Engineering",
+    "Telecommunications Engineering",
+    "related technical disciplines in software engineering"
+  ],
+  "years_experience_required": "4 years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

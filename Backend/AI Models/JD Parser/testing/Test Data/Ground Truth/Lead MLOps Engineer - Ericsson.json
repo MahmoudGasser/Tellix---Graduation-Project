@@ -1,0 +1,15 @@
+{
+  "job_title": "ml/mlops lead",
+  "seniority": "lead",
+  "required_skills": ["communication skills", "mentoring skills"],
+  "preferred_skills": [],
+  "required_tools_tech": ["aws sagemaker", "terraform", "cloudformation", "cdk", "docker", "kubernetes", "python", "tensorflow", "pytorch", "scikit-learn", "git", "ci/cd"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["lead ml infrastructure design", "implement deployment pipelines", "establish mlops best practices", "architect infrastructure as code", "guide cross-functional teams", "drive software engineering adoption", "mentor team members", "collaborate with stakeholders", "design monitoring solutions", "lead technical decision-making"],
+  "domain_keywords": ["5g", "machine learning", "artificial intelligence", "automation", "cloud computing", "telecommunications"],
+  "education_requirements": ["bachelor's degree computer science", "bachelor's degree data science", "master's degree computer science", "master's degree data science"],
+  "years_experience_required": "5+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": ["must have ability"]
+}

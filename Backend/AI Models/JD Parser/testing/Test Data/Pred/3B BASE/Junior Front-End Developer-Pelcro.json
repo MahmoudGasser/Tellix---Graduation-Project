@@ -1,0 +1,37 @@
+{
+  "job_title": "Junior Front-End Developer",
+  "seniority": "",
+  "required_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript (ES6+)",
+    "ReactJS"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Webpack",
+    "Babel",
+    "TailwindCSS",
+    "styled-components"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Maintain and enhance the Pelcro React Elements library",
+    "Implement responsive and accessible UIs",
+    "Collaborate with cross-functional teams",
+    "Contribute ideas to improve development workflow",
+    "Stay up to date on front-end trends and tools"
+  ],
+  "domain_keywords": [
+    "billing platform",
+    "AI",
+    "LLMs",
+    "Instant Payments",
+    "crypto"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "0–2 years",
+  "employment_type": "remote",
+  "location_type": "",
+  "must_have_phrases": []
+}

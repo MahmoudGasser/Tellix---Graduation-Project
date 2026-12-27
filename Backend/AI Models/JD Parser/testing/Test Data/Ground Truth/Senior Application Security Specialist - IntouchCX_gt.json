@@ -1,0 +1,51 @@
+{
+  "job_title": "Senior Application Security Specialist",
+  "seniority": "senior",
+  "required_skills": [
+    "code review",
+    "agile",
+    "penetration testing",
+    "vulnerability management",
+    "threat monitoring",
+    "fuzzing"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    ".net",
+    "c#",
+    "python",
+    "asp",
+    "burp suite",
+    "zap",
+    "sqlmap",
+    "ci/cd",
+    "sast",
+    "dast",
+    "iast",
+    "owasp"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "assess software for security vulnerabilities",
+    "work with development team on sprint planning",
+    "develop and manage security testing tools",
+    "provide security reviews for code-release",
+    "implement automated vulnerability scanning tools",
+    "champion security software development lifecycle",
+    "document and communicate found security issues",
+    "identify methods to bolster threat detection",
+    "liaise with third parties for security assessments",
+    "attend client meetings and respond to questionnaires"
+  ],
+  "domain_keywords": [
+    "customer experience"
+  ],
+  "education_requirements": [
+    "bachelor's degree in computer science",
+    "bachelor's degree in information security"
+  ],
+  "years_experience_required": "5 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

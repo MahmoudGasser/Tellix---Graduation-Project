@@ -1,0 +1,55 @@
+{
+  "job_title": "Digital Implementation Engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "analysis",
+    "communication",
+    "self-motivated",
+    "disciplined",
+    "proactive"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "tcl",
+    "perl",
+    "python",
+    "make",
+    "shell scripting"
+  ],
+  "preferred_tools_tech": [
+    "design compiler",
+    "icc",
+    "icc2",
+    "primetime",
+    "icv",
+    "calibre",
+    "redhawk"
+  ],
+  "responsibilities": [
+    "develop and maintain digital backend design",
+    "perform logic synthesis and dft implementation",
+    "execute floorplanning and power planning",
+    "perform placement, clock tree synthesis, routing",
+    "conduct parasitic extraction and static timing analysis",
+    "perform physical verification for design rules",
+    "analyze electromigration and ir drop violations",
+    "maintain design flows to meet requirements",
+    "interface with product team on constraints"
+  ],
+  "domain_keywords": [
+    "mixed-signal",
+    "testchips",
+    "asic"
+  ],
+  "education_requirements": [
+    "b.sc. in computer engineering",
+    "b.sc. in electronics engineering"
+  ],
+  "years_experience_required": "0-2 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong problem solving"
+  ]
+}

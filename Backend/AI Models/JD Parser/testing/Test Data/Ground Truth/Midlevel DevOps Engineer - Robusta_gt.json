@@ -1,0 +1,60 @@
+{
+  "job_title": "DevOps Engineer",
+  "seniority": "",
+  "required_skills": [
+    "troubleshooting",
+    "problem solving",
+    "work independently",
+    "teamwork",
+    "communication",
+    "interpersonal skills",
+    "attention to detail",
+    "manage multiple tasks"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "lan",
+    "wan",
+    "vpn",
+    "wireless networks",
+    "firewalls",
+    "virtualization"
+  ],
+  "preferred_tools_tech": [
+    "ccna",
+    "comptia network+",
+    "cissp"
+  ],
+  "responsibilities": [
+    "manage and maintain on-premises it infrastructure",
+    "monitor system performance to ensure availability",
+    "perform regular updates patches and system maintenance",
+    "design implement and manage network configurations",
+    "troubleshoot and resolve connectivity and performance issues",
+    "monitor and optimize network traffic and performance",
+    "configure manage and monitor firewalls",
+    "manage port configurations and secure communication",
+    "implement and maintain security protocols",
+    "conduct regular security audits and vulnerability assessments",
+    "manage user accounts permissions and access control",
+    "perform backups and recovery procedures",
+    "maintain documentation for infrastructure and configurations",
+    "collaborate with it teams on projects",
+    "provide technical support to internal users",
+    "support planning and implementation of infrastructure upgrades"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bachelor's degree in information technology",
+    "bachelor's degree in computer science"
+  ],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "onsite",
+  "must_have_phrases": [
+    "proven experience managing on-premises it infrastructure",
+    "strong experience with firewalls",
+    "hands-on experience with lan",
+    "solid understanding of security protocols"
+  ]
+}

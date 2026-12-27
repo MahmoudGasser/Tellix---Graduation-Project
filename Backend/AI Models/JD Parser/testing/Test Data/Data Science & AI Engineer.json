@@ -1,0 +1,15 @@
+{
+  "job_title": "junior ai engineer",
+  "seniority": "junior",
+  "required_skills": ["problem solving", "analytical skills", "communication", "teamwork", "data structures", "algorithms", "statistical techniques", "prompt engineering", "mlops principles"],
+  "preferred_skills": ["nlp", "computer vision", "embeddings", "chunking strategies", "devops practices"],
+  "required_tools_tech": ["python", "tensorflow", "pytorch", "openai", "claude", "faiss", "pinecone"],
+  "preferred_tools_tech": ["aws", "azure", "google cloud", "langchain", "llamaindex", "hugging face transformers"],
+  "responsibilities": ["develop ai models", "develop algorithms", "perform data analysis", "prepare data sets", "implement ml pipelines", "collaborate with teams", "integrate ai capabilities", "conduct experiments", "optimize model performance", "optimize scalability", "stay updated research"],
+  "domain_keywords": ["artificial intelligence", "machine learning", "data science"],
+  "education_requirements": ["bachelor's degree", "computer science", "engineering"],
+  "years_experience_required": "1-2 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

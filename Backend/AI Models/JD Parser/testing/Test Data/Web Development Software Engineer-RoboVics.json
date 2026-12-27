@@ -1,0 +1,15 @@
+{
+  "job_title": "web development software engineer",
+  "seniority": "",
+  "required_skills": [],
+  "preferred_skills": [],
+  "required_tools_tech": ["php", "html", "css", "javascript", "ajax", "sql", "git", "web services", "third-party apis"],
+  "preferred_tools_tech": ["laravel", "joomla", "drupal", "wordpress", "android", "xamarin", "unity 3d"],
+  "responsibilities": ["maintain company products", "improve company products", "write clean code", "produce detailed specifications", "troubleshoot software", "test software", "maintain databases", "ensure optimization", "ensure functionality", "contribute to development lifecycle", "follow industry best practices", "develop new features", "deploy new features"],
+  "domain_keywords": ["software engineering", "web development"],
+  "education_requirements": ["bachelor's degree", "master's degree", "computer science", "engineering"],
+  "years_experience_required": "1+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

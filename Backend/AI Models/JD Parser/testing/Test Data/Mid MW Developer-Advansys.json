@@ -1,0 +1,15 @@
+{
+  "job_title": "mid middleware developer",
+  "seniority": "mid",
+  "required_skills": ["problem solving", "analytical skills", "communication", "teamwork"],
+  "preferred_skills": ["agile environments"],
+  "required_tools_tech": ["ibm websphere", "tibco", "mulesoft", "jms", "soap", "restful services", "api management", "java", ".net", "message brokers", "esb", "api gateways"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["design middleware components", "develop middleware components", "maintain middleware components", "develop integration solutions", "implement integration solutions", "ensure secure data exchange", "collaborate with developers", "collaborate with architects", "collaborate with analysts", "understand integration requirements", "propose integration solutions", "monitor middleware performance", "troubleshoot middleware issues", "optimize middleware reliability", "document middleware architecture", "document configurations", "document workflows", "document support procedures", "participate in code reviews", "improve development standards"],
+  "domain_keywords": ["middleware", "enterprise applications", "integration", "business process automation"],
+  "education_requirements": ["bachelor's degree", "computer science", "information technology"],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

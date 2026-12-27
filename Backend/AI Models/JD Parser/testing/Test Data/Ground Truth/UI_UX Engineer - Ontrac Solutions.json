@@ -1,0 +1,37 @@
+{
+  "job_title": "UI/UX Engineer",
+  "seniority": "",
+  "required_skills": [
+    "ux design principles"
+  ],
+  "preferred_skills": [
+    "enterprise design systems experience",
+    "designing for fintech or telecom applications"
+  ],
+  "required_tools_tech": [
+    "blazor",
+    "react",
+    ".net api",
+    "azure",
+    "entra id"
+  ],
+  "preferred_tools_tech": [
+    "power bi embedded"
+  ],
+  "responsibilities": [
+    "design ux for ai-driven dashboards",
+    "build frontends using blazor or react",
+    "integrate with .net backend apis",
+    "collaborate with data science and bi teams",
+    "design intuitive interfaces for fraud monitoring"
+  ],
+  "domain_keywords": [
+    "telecom",
+    "fintech"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

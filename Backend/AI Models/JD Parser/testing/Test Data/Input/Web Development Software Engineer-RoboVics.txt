@@ -1,0 +1,31 @@
+Full job description
+Job Title: Web Development Software Engineer.
+Job Location: Egypt – Cairo.
+Job type: Full Time.
+Job Category: Software Engineering.
+Job Description
+
+
+Maintain and improve company products.
+Write “clean”, well designed code.
+Produce detailed specifications.
+Troubleshoot, test and maintain the core product software and databases to ensure strong optimization and functionality
+Contribute in all phases of the development lifecycle.
+Follow industry best practices.
+Develop and deploy new features to facilitate related procedures and tools if necessary.
+Qualifications
+
+
+BS/MS degree in Computer Science, Engineering or a related subject.
+At Least 1 Year of Experience as a software Developer.
+Proven software development experience in PHP is a must.
+Laravel Framework knowledge is a plus.
+Understanding of open source projects like Joomla, Drupal, Wikis, wordpress , etc.
+Demonstrable knowledge of web technologies including HTML, CSS, Javascript, AJAX is a must..
+Good knowledge of relational databases, version control tools and of developing web services.
+Experience in common third-party APIs (Google, Facebook, Ebay etc).
+Passion for best design and coding practices and a desire to develop new bold ideas.
+Native Android development is plus.
+Knowledge of cross platforms like Xamarin, Unity 3d is a big plus.
+Proficient understanding of code versioning tools, such as Git.
+If interested and have the qualifications above, Please send your Resume to career@robovics.com with job code in the e-mail subject.

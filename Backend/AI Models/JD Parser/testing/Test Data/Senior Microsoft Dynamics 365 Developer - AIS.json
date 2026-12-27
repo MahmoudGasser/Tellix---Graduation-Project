@@ -1,0 +1,15 @@
+{
+  "job_title": "senior microsoft dynamics 365 technical consultant",
+  "seniority": "senior",
+  "required_skills": ["system architecture", "performance optimization", "communication", "stakeholder collaboration", "troubleshooting", "mentoring", "devops practices"],
+  "preferred_skills": ["public sector experience", "mea region experience"],
+  "required_tools_tech": ["dynamics 365", "x++", "c#", ".net", "javascript", "sql server", "rest apis", "odata", "data management framework", "logic apps", "azure functions", "service bus", "ssrs", "power bi", "power automate", "power apps", "dataverse", "lifecycle services", "visual studio", "azure devops"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["lead technical architecture", "design solutions", "develop d365 solutions", "customize d365", "extend d365 functionality", "architect system integrations", "participate in project lifecycle", "conduct code reviews", "enforce devops practices", "collaborate with consultants", "translate business requirements", "develop custom reports", "execute data migration", "ensure system performance", "maintain technical documentation", "mentor junior consultants", "support pre-sales activities"],
+  "domain_keywords": ["finance", "supply chain", "crm", "enterprise software", "azure services"],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

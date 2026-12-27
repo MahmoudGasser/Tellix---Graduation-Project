@@ -1,0 +1,35 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "experience building backend web services in go (golang)",
+    "strong problem-solving skills",
+    "attention to detail"
+  ],
+  "preferred_skills": [
+    "exposure to react and typescript for front-end development",
+    "experience with containerization tools such as docker"
+  ],
+  "required_tools_tech": [
+    "go (golang)",
+    "python"
+  ],
+  "preferred_tools_tech": [
+    "docker"
+  ],
+  "responsibilities": [
+    "design, develop, and maintain backend web services and apis",
+    "conduct code reviews",
+    "resolve performance bottlenecks, bugs, and technical issues"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "solid experience building backend web services in go (golang)",
+    "strong problem-solving skills",
+    "attention to detail"
+  ]
+}

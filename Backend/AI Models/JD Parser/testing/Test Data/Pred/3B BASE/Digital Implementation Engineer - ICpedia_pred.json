@@ -1,0 +1,39 @@
+{
+  "job_title": "Digital Implementation Engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "verbal and written communication"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "tcl",
+    "perl",
+    "python",
+    "make",
+    "shell scripting"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "developing and maintaining digital backend design",
+    "logic synthesis and DFT implementation",
+    "floorplanning and power planning",
+    "placement, clock tree synthesis, and routing",
+    "parasitic extraction and static timing analysis",
+    "physical verification (DRC, LVS, antenna checking)",
+    "understanding electromigration and IR drop analysis"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "b.sc. in computer/electronics engineering"
+  ],
+  "years_experience_required": "0-2 years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "good scripting skills for tcl, perl or python, make, shell scripting",
+    "strong problem solving and analysis abilities",
+    "knowledge of physical implementation and verification tools (design compiler, icc/icc2, primetime, icv/calibre, redhawk)"
+  ]
+}

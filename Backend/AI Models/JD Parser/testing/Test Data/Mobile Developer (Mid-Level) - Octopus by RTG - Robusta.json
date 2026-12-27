@@ -1,0 +1,15 @@
+{
+  "job_title": "mobile developer",
+  "seniority": "mid-level",
+  "required_skills": ["english communication", "mobile security", "clean code", "structured architecture"],
+  "preferred_skills": [],
+  "required_tools_tech": ["swift", "kotlin", "ios", "android", "restful apis", "azure app services", "oauth2", "openid connect", "ci/cd pipelines", "secure storage", "token management", "app store deployment", "google play deployment"],
+  "preferred_tools_tech": ["auth0"],
+  "responsibilities": ["develop native mobile apps", "implement authentication flows", "integrate restful apis", "build offline-first capabilities", "design mobile architectures", "contribute to backend design", "handle api errors", "manage token lifecycles", "ensure app performance", "contribute to technical decisions", "collaborate with backend engineers", "optimize retry strategies"],
+  "domain_keywords": ["travel tech", "mobile development", "native development"],
+  "education_requirements": [],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "remote",
+  "must_have_phrases": ["fluency in english is mandatory"]
+}

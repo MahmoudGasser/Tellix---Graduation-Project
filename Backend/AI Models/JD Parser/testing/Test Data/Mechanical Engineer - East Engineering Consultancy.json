@@ -1,0 +1,15 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": ["problem solving", "analytical skills", "communication", "teamwork"],
+  "preferred_skills": [],
+  "required_tools_tech": ["autocad", "solidworks"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["design mechanical systems", "develop mechanical systems", "implement mechanical components", "prepare technical drawings", "prepare specifications", "prepare reports", "conduct site inspections", "supervise installation works", "ensure safety compliance", "ensure regulatory compliance", "coordinate with project managers", "coordinate with contractors", "coordinate with engineers", "perform testing", "perform troubleshooting", "perform system maintenance", "monitor project progress", "ensure timely completion", "provide technical support", "provide engineering solutions"],
+  "domain_keywords": ["mechanical engineering", "hvac", "plumbing", "mechanical systems"],
+  "education_requirements": ["bachelor's degree", "mechanical engineering"],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

@@ -1,0 +1,52 @@
+{
+  "job_title": "Backend Engineer II",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "debugging",
+    "code review"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "python",
+    "django",
+    "rest api",
+    "kubernetes",
+    "git",
+    "docker"
+  ],
+  "preferred_tools_tech": [
+    "machine learning"
+  ],
+  "responsibilities": [
+    "develop and deploy software",
+    "collaborate with data scientists",
+    "maintain and support projects",
+    "create unit tests",
+    "analyze business requirements",
+    "research software technologies",
+    "contribute to process improvements",
+    "collaborate with frontend developers",
+    "design and implement devops concepts"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bs/ma/ba in computer science",
+    "ms or phd in computer science"
+  ],
+  "years_experience_required": "",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "expert knowledge of python",
+    "expert knowledge of django/django rest framework",
+    "expert knowledge of restful apis",
+    "solid understanding of tcp/ip",
+    "in-depth knowledge of relational databases",
+    "strong knowledge of application security",
+    "excellent experience in using git",
+    "excellent experience in using docker",
+    "in-depth knowledge of machine learning"
+  ]
+}

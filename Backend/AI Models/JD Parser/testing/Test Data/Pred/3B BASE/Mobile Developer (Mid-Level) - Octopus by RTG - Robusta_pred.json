@@ -1,0 +1,38 @@
+{
+  "job_title": "",
+  "seniority": "mid",
+  "required_skills": [
+    "mobile development",
+    "rest apis",
+    "oauth2",
+    "authentication",
+    "security best practices",
+    "clean code",
+    "structured architecture"
+  ],
+  "required_tools_tech": [
+    "swift (ios)",
+    "kotlin (android)",
+    "azure app services",
+    "auth0 (oauth2 / oidc)",
+    "ci/cd pipelines",
+    "secure storage",
+    "app store deployment"
+  ],
+  "responsibilities": [
+    "design and build mobile apps",
+    "implement secure auth flows",
+    "integrate with backend services",
+    "design scalable architectures",
+    "contribute to technical decisions",
+    "collaborate with backend engineers"
+  ],
+  "domain_keywords": [
+    "travel tech"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "3+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

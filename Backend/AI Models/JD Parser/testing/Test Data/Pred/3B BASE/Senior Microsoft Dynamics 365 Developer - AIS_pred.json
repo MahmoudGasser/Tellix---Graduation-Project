@@ -1,0 +1,42 @@
+{
+  "job_title": "",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "x++",
+    ".net",
+    "c#",
+    "power apps",
+    "security framework"
+  ],
+  "responsibilities": [
+    "lead technical architecture",
+    "execute data migrations",
+    "ensure system performance",
+    "maintain documentation"
+  ],
+  "domain_keywords": [
+    "finance",
+    "supply chain",
+    "crm"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in dynamics 365",
+    "strong experience in x++",
+    "strong experience in c#",
+    "strong experience in dmf",
+    "strong experience in power automate",
+    "strong experience in power apps",
+    "strong experience in security framework"
+  ]
+}

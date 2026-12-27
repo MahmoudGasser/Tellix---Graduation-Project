@@ -1,0 +1,17 @@
+We are hiring a Backend Engineer to build scalable APIs and data services.
+
+Responsibilities
+- Build REST APIs using Python or Node.js
+- Design SQL databases (PostgreSQL preferred)
+- Deploy services on AWS with Docker
+
+Requirements (must have)
+- 3+ years of backend experience
+- Python
+- AWS
+- SQL
+
+Preferred / Nice to have
+- Redis
+- FastAPI
+- Kubernetes

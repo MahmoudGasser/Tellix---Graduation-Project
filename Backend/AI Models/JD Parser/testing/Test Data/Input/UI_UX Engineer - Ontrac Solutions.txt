@@ -1,0 +1,27 @@
+UI/UX Engineer
+Full job description
+Working across telecom and fintech domains, you will design interfaces that surface AI-driven insights for network operations, fraud detection, customer behaviour analytics, and financial service management.
+
+ROLE MISSION
+Design and build secure, enterprise-grade user experiences for AI, data, and automation products within the Microsoft Azure ecosystem.
+
+SUCCESS IN FIRST 90 DAYS
+
+Deliver production-ready dashboards and decision interfaces
+Establish reusable UI/UX patterns for AI and BI products
+Integrate Blazor (preferred) or React frontends with .NET APIs
+KEY RESPONSIBILITIES
+Design UX for AI-driven dashboards, alerts, and operational workflows used by telecom network and fintech operations teams
+Build frontends using Blazor (Server/WASM) or React with strict security controls for sensitive customer and financial data
+Integrate with .NET backend APIs secured via Entra ID across telecom and fintech platforms
+Collaborate with Data Science, BI, and Automation teams to ensure cohesive product experiences
+Design intuitive interfaces for fraud monitoring dashboards, customer analytics portals, and network performance tools
+MUST-HAVE SKILLS
+Blazor or React
+.NET API integration
+UX design principles
+Azure authentication and security patterns
+NICE-TO-HAVE
+Power BI Embedded
+Enterprise design systems experience
+Experience designing for fintech or telecom applications

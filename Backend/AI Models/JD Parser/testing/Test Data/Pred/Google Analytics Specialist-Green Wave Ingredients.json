@@ -1,0 +1,33 @@
+{
+  "job_title": "Google Analytics Specialist",
+  "seniority": "",
+  "required_skills": [
+    "data visualization"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Google Analytics (GA4)",
+    "Google Tag Manager",
+    "Looker Studio",
+    "BigQuery"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Manage web tracking and analytics reporting",
+    "Implement advanced Google Analytics event tracking",
+    "Configure and manage Google Tag Manager",
+    "Build and maintain comprehensive reports and dashboards"
+  ],
+  "domain_keywords": [
+    "e-commerce"
+  ],
+  "education_requirements": [
+    "Bachelor's (Preferred)"
+  ],
+  "years_experience_required": "3 years",
+  "employment_type": "Full-time",
+  "location_type": "Remote",
+  "must_have_phrases": [
+    "Google Analytics"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [
+    "network troubleshooting",
+    "firewall configuration",
+    "server administration",
+    "backup procedures",
+    "security protocols"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "firewalls",
+    "network equipment",
+    "virtualization technologies"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "manage infrastructure",
+    "monitor system performance",
+    "perform updates and maintenance",
+    "design and manage networks",
+    "resolve connectivity issues",
+    "configure firewalls",
+    "administer user accounts",
+    "provide technical support",
+    "collaborate with IT teams"
+  ],
+  "domain_keywords": [
+    "infrastructure management",
+    "networking",
+    "security"
+  ],
+  "education_requirements": [
+    "information technology",
+    "computer science",
+    "related field"
+  ],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience managing on-premises IT infrastructure",
+    "hands-on experience with LAN, WAN, VPN, and wireless networks",
+    "experience with server administration and virtualization technologies",
+    "strong troubleshooting and problem-solving abilities",
+    "solid understanding of security protocols and best practices",
+    "ability to work independently and within a team",
+    "strong communication and interpersonal skills",
+    "high attention to detail and ability to manage multiple tasks"
+  ]
+}

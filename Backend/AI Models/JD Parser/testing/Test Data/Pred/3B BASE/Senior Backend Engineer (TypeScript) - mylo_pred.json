@@ -1,0 +1,36 @@
+{
+  "job_title": "",
+  "seniority": "",
+  "required_skills": [],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "typescript",
+    "sql",
+    "nosql",
+    "mongodb",
+    "couchbase",
+    "redis"
+  ],
+  "preferred_tools_tech": [
+    "docker",
+    "kubernetes",
+    "azure",
+    "aws"
+  ],
+  "responsibilities": [
+    "Responsible for the system build and functionality.",
+    "Integrate the application with all required systems and services.",
+    "Provide clean and easy to use APIs and data streams for the frontend part of the system.",
+    "Full responsibility for the application functionality, performance and scalability.",
+    "Write clean modern APIs, integrate with legacy systems and work with databases.",
+    "Contribute to the creation of a safe, collaborative, growth-focused, purposeful, values-driven, and diverse company culture."
+  ],
+  "domain_keywords": [
+    "fintech"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": []
+}

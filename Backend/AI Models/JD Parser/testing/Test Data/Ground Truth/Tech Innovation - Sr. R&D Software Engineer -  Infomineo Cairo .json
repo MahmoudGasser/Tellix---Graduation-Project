@@ -1,0 +1,15 @@
+{
+  "job_title": "senior research & development engineer",
+  "seniority": "senior",
+  "required_skills": ["communication", "collaboration", "clean code", "design patterns", "software engineering fundamentals"],
+  "preferred_skills": [],
+  "required_tools_tech": ["backend development", "distributed systems", "messaging queues", "caching layers", "resource pools", "asynchronous processing", "document processing", "vectorization", "semantic search", "rag pipelines"],
+  "preferred_tools_tech": ["llm observability", "telemetry", "tracing", "monitoring", "infrastructure as code", "container orchestration", "gitops", "automated deployment pipelines", "saas api integration"],
+  "responsibilities": ["design ai-driven solutions", "implement ai solutions", "automate business tasks", "build scalable applications", "maintain large-scale systems", "collaborate with tech leads", "collaborate with product teams", "propose improvements", "implement improvements", "stay updated on advancements"],
+  "domain_keywords": ["ai", "automation", "business insights", "business research", "data analytics", "consulting"],
+  "education_requirements": [],
+  "years_experience_required": "3-5 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": []
+}

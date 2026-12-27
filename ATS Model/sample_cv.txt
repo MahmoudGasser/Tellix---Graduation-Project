@@ -1,0 +1,74 @@
+Mohamed Saber
+Cairo, Egypt
+Email: mohamed.saber@email.com
+
+Phone: +20 10 0000 0000
+GitHub: github.com/mohamedsaber
+LinkedIn: linkedin.com/in/mohamedsaber
+
+Professional Summary
+
+Junior Backend Developer with strong foundations in JavaScript and .NET development. Experienced in building RESTful APIs, working with SQL databases, and implementing authentication systems. Passionate about scalable backend architecture and clean code practices.
+
+Education
+
+Bachelor of Computer Science
+Ain Shams University
+Expected Graduation: 2026
+
+Technical Skills
+
+Languages: JavaScript, C#, Python
+Backend: Node.js, Express.js, ASP.NET Core
+Databases: MySQL, SQL Server
+Tools: Git, Docker, Postman
+Concepts: REST APIs, JWT Authentication, MVC Architecture
+
+Projects
+E-Commerce REST API
+
+Built a RESTful API using Node.js and Express
+
+Implemented JWT authentication
+
+Designed relational database schema in MySQL
+
+Integrated product filtering and pagination
+
+Task Management System (.NET)
+
+Developed backend using ASP.NET Core
+
+Implemented CRUD operations
+
+Connected SQL Server database
+
+Deployed locally using Docker
+
+Authentication Service
+
+Built login/register system
+
+Used hashing and token-based authentication
+
+Implemented role-based access control
+
+Experience
+
+Backend Developer Intern
+Tech Startup (Remote)
+June 2025 – September 2025
+
+Assisted in API development
+
+Fixed backend bugs
+
+Wrote unit tests
+
+Participated in code reviews
+
+Certifications
+
+CCNA (Cisco Certified Network Associate)
+
+Linux Fundamentals

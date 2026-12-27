@@ -1,0 +1,15 @@
+{
+  "job_title": "ui/ux engineer",
+  "seniority": "",
+  "required_skills": ["ux design principles", "api integration", "security patterns"],
+  "preferred_skills": ["enterprise design systems", "fintech design experience", "telecom design experience"],
+  "required_tools_tech": ["react", ".net", "azure", "entra id"],
+  "preferred_tools_tech": ["blazor","power bi embedded"],
+  "responsibilities": ["deliver production-ready dashboards", "establish reusable ui/ux patterns", "design ai-driven dashboards", "build secure frontends", "integrate .net apis", "collaborate with data science teams", "design fraud monitoring tools"],
+  "domain_keywords": ["telecom", "fintech", "network operations", "fraud detection", "customer behaviour analytics", "financial service management"],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [""]
+}

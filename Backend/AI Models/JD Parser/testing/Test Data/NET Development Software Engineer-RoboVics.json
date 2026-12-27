@@ -1,0 +1,15 @@
+{
+  "job_title": ".net development software engineer",
+  "seniority": "",
+  "required_skills": ["object-oriented programming", "design patterns", "architectural patterns", "scalable application design"],
+  "preferred_skills": [],
+  "required_tools_tech": [".net", "c#", "wpf", "windows forms", "html", "css", "javascript", "ajax", "sql", "git", "web services"],
+  "preferred_tools_tech": ["wcf", "prism", "mono"],
+  "responsibilities": ["maintain company products", "improve company products", "translate storyboards into applications", "translate use cases into applications", "ensure application performance", "ensure application quality", "ensure application responsiveness", "identify bottlenecks", "identify bugs", "devise solutions", "write clean code", "produce detailed specifications", "troubleshoot software", "test software", "maintain software", "maintain databases", "contribute to development lifecycle", "follow industry best practices"],
+  "domain_keywords": ["software engineering"],
+  "education_requirements": ["bachelor's degree", "master's degree", "computer science", "engineering"],
+  "years_experience_required": "1+ years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

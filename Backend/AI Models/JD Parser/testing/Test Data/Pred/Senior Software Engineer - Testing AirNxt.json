@@ -1,0 +1,39 @@
+{
+  "job_title": "Senior Test Engineer",
+  "seniority": "Senior",
+  "required_skills": [
+    "Problem-solving"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Playwright (TypeScript)",
+    "Appium (Java)",
+    "Postman (and Playwright API testing)"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Collaborate with product managers and developers to understand business and technical requirements.",
+    "Create detailed, structured test cases using Xray based on user stories and technical specs.",
+    "Manage the full testing process through JIRA/Xray, from planning to execution and closure.",
+    "Contribute to development team activities such as Reviewing pull requests, Pair programming on features or bug fixes, Writing or debugging non-test-related code (e.g., utilities, services).",
+    "Perform mobile app testing on iOS using Appium and Java.",
+    "Validate endpoints, payloads, headers, and backend integrations.",
+    "Maintain test documentation, including plans, cases, and automation coverage.",
+    "Deliver clear, actionable test reports and participate in quality gate reviews."
+  ],
+  "domain_keywords": [
+    "MRO",
+    "Aviation"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "4+ years",
+  "employment_type": "Full-time",
+  "location_type": "Hybrid",
+  "must_have_phrases": [
+    "Requirement Analysis",
+    "Test Planning & Case Creation",
+    "Hands-on support for development activities",
+    "API Testing",
+    "CI/CD & DevOps Collaboration"
+  ]
+}

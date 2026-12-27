@@ -1,0 +1,32 @@
+{
+  "job_title": "IT Service Delivery Manager",
+  "seniority": "manager",
+  "required_skills": [
+    "communication",
+    "customer handling",
+    "english"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "microsoft mcse",
+    "vmware esxi"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "managing overall seamless integration of it services",
+    "managing entire lifecycle of it services",
+    "maintaining service level agreements",
+    "ensuring service quality",
+    "managing client relationships",
+    "developing and implementing it service delivery strategies",
+    "leading and mentoring it service delivery teams"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "4 years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "required microsoft mcse or mcitp"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "job_title": "",
+  "seniority": "senior",
+  "required_skills": [],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "metasploit",
+    "burp-suite"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Execute various levels of security testing on mobile and web applications",
+    "Automate application scanning and vulnerability assessment processes",
+    "Validate identified security issues within applications",
+    "Collaborate with Development on application security threat models",
+    "Work with Product Teams to ensure features and functionality conform to security requirements",
+    "Support internal audit controls related to application security"
+  ],
+  "domain_keywords": [
+    "e-commerce"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong understanding of secure web application design principles and frameworks such as OWASP"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "job_title": "Junior AI Engineer",
+  "seniority": "junior",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "agile",
+    "debugging",
+    "code review",
+    "teamwork",
+    "model versioning",
+    "deployment"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "python",
+    "tensorflow",
+    "pytorch"
+  ],
+  "preferred_tools_tech": [
+    "openai",
+    "claude",
+    "rag",
+    "faiss",
+    "pinecone",
+    "langchain",
+    "llamaindex",
+    "hugging face transformers",
+    "embeddings",
+    "chunking"
+  ],
+  "responsibilities": [
+    "assist in developing ai models",
+    "perform data analysis",
+    "implement machine learning pipelines",
+    "collaborate with cross-functional teams",
+    "conduct experiments",
+    "stay updated with latest ai research"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "engineering",
+    "related field"
+  ],
+  "years_experience_required": "1-2 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in ai",
+    "solid understanding of ml",
+    "proficiency in python",
+    "strong analytical and problem-solving skills",
+    "good understanding of data structures",
+    "familiarity with prompt engineering",
+    "basic understanding of rag",
+    "exposure to llm-based agent frameworks",
+    "solid understanding of mlops",
+    "excellent communication and teamwork skills"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "job_title": "Senior Microsoft Developer",
+  "seniority": "senior",
+  "required_skills": [
+    "organizational skills",
+    "planning",
+    "time management",
+    "leadership",
+    "presentation skills",
+    "analytical skills",
+    "communications skills",
+    "process re-engineering",
+    "customer orientation",
+    "result orientation",
+    "active listening"
+  ],
+  "preferred_skills": [
+    "microsoft certifications"
+  ],
+  "required_tools_tech": [
+    "vb.net",
+    "c++",
+    ".net",
+    "html",
+    "css",
+    "xml",
+    "ajax",
+    "javascript",
+    "sql",
+    "crystal reports",
+    "sql server",
+    "ms access"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "design develop and support .net applications",
+    "implement solutions following best practices",
+    "develop analysis and design documents",
+    "assist in development of use cases",
+    "work with qa team to ensure accuracy",
+    "analyze customer business process and controls",
+    "provide technical support to sales team"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "b.sc. of computer engineer",
+    "b.sc. of computer science",
+    "b.sc. of computer related"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "minimum 3 years experience in similar position"
+  ]
+}

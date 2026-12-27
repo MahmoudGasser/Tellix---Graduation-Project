@@ -1,0 +1,48 @@
+{
+  "job_title": "Mid Middleware (MW) Developer",
+  "seniority": "mid",
+  "required_skills": [
+    "problem solving",
+    "analytical skills",
+    "communication",
+    "teamwork",
+    "integration patterns",
+    "data transformation",
+    "error handling"
+  ],
+  "preferred_skills": [
+    "agile"
+  ],
+  "required_tools_tech": [
+    "ibm websphere",
+    "tibco",
+    "mulesoft",
+    "jms",
+    "soap",
+    "rest api",
+    "api management",
+    "java",
+    ".net"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "design develop and maintain middleware components",
+    "develop and implement integration solutions",
+    "ensure reliable and secure data exchange",
+    "collaborate with teams to understand integration requirements",
+    "monitor troubleshoot and optimize middleware performance",
+    "document middleware architecture configurations and workflows",
+    "participate in code reviews"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bachelor's degree in computer science",
+    "bachelor's degree in information technology"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "proficiency in java"
+  ]
+}

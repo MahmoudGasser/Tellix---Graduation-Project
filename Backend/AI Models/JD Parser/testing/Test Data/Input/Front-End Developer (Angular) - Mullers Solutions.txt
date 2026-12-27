@@ -1,0 +1,40 @@
+Full job description
+Müller's Solutions is looking for a talented Front-End Developer with expertise in Angular to join our team. In this role, you will be responsible for developing dynamic and responsive user interfaces for our web applications. You will work closely with designers and back-end developers to create seamless user experiences while implementing best practices in web development.
+
+Responsibilities:
+
+Develop and maintain high-quality, efficient, and scalable front-end applications using Angular.
+Collaborate with UI/UX designers to translate design wireframes and mockups into high-quality code.
+Work with back-end developers to integrate APIs and services to deliver robust front-end functionality.
+Optimize applications for maximum speed and scalability while ensuring responsiveness across devices.
+Conduct code reviews to maintain high coding standards and share knowledge with team members.
+Stay updated with emerging trends and technologies in front-end development and suggest improvements.
+Troubleshoot and debug applications to ensure a smooth user experience.
+Test and debug applications across different browsers and devices.
+
+
+Requirements
+
+Requirements:
+
+Bachelor's degree in Computer Science, Web Development, or a related field.
+Proven experience as a Front-End Developer with strong proficiency in Angular and TypeScript.
+Solid understanding of HTML, CSS, and JavaScript, as well as modern front-end development practices.
+Experience with RESTful APIs and integrating back-end services.
+Familiarity with version control systems, preferably Git.
+Knowledge of responsive design principles and frameworks (e.g., Bootstrap, Material Design).
+Ability to write clean, maintainable, and efficient code.
+Strong problem-solving skills and attention to detail.
+Effective communication and collaboration skills to work within a team environment.
+Preferred Qualifications:
+
+Experience with state management libraries (e.g., NgRx or Redux).
+Familiarity with testing frameworks and tools (e.g., Jasmine, Karma, Protractor).
+A strong portfolio showcasing previous front-end projects and applications.
+Knowledge of web performance optimization techniques.
+3+ years of hands-on experience in front-end development using Angular.
+Soft Skills:
+
+Strong attention to detail and a commitment to delivering high-quality work.
+Ability to balance multiple tasks and meet tight deadlines.
+Excellent teamwork and interpersonal skills.

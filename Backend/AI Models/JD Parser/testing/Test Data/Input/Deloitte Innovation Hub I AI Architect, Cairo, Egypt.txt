@@ -1,0 +1,80 @@
+Full job description
+Location
+Cairo, Egypt Delivery Center
+
+AI Architect, Cairo, Egypt
+
+Connect to your career at Deloitte
+
+Deloitte, established globally in 1845, is the world’s largest and leading professional services firm, providing Audit & Assurance, Tax & Legal and Consulting and related services to public and private clients spanning multiple industries. Present in more than 150 countries, Deloitte is distinct in its ability to help clients solve their most complex problems, from strategy to implementation.
+
+Deloitte innovation hub (DIH) is a strategic initiative established by Deloitte North & South Europe (NSE) to support our ambition to become the leading business transformation partner of choice for our clients and to expand and scale our delivery footprint across EMEA. With access to a scaled, diverse, highly skilled, motivated, and engaged workforce, DIH is delivering complex technical solutions for clients’ most complex business problems, across portfolios that include ‘Strategy & Transactions’, ‘Customer’, ‘Engineering, AI & Data, ‘Enterprise, Technology & Performance’ and ‘Cyber’. DIH is aiming to become the destination for top talents in Egypt for a long, exciting career.
+
+We invest in outstanding people of diverse talents and backgrounds and empower them to achieve more than they could elsewhere. Our work combines advice with action and integrity. We believe that when our clients and society are stronger, so are we. Our organization has grown in scale and diversity, providing services across the region, with our shared culture remaining the same. We aim to help clients realize their ambitions, make a positive difference in society, and maximize the success of our people. This drive fuels the commitment and humanity that run deep through our every action.
+
+
+
+Connect to your opportunity.
+
+The team sits within AI & Data consulting group. You’ll be working on a range of initiatives and projects across different sectors.
+Our projects vary greatly and your responsibility as a consultant will differ based on the focus of the client engagement and your skillset.
+As an AI Architect, your role will be to develop the AI architecture strategy, supporting our clients to design, implement and operate scalable architectures that support the effective deployment of AI models. You will play a critical role in designing and delivering innovative architectures that seamlessly integrate AI solutions with existing enterprise systems.
+You are an exceptional communicator, able to articulate complex technical concepts to both technical and non-technical stakeholders with ease. You have a strong ability to collaborate and work effectively in a team environment, leveraging the strengths of others to achieve common goals. You are outcome focused and have a desire to be pragmatic in your approach to designing and delivering high-quality solutions that meet or exceed client expectations.
+Responsibilities include:
+Translate the vision of senior client stakeholders and senior Deloitte architects into the AI/ML/GenAI architectural strategy and implementation roadmap, ensuring alignment with strategic goals and digital transformation efforts.
+Collaborate with Enterprise, Application, Data & DevOps Architects, Data scientists, MLOps & GenAI Engineers, and Business teams to pilot use cases and discuss architectural design.
+Select appropriate technologies from a pool of open-source and commercial offerings, considering deployment models and integration with existing tools.
+Support the successful execution and operational improvement of AI-powered applications using agile methodology.
+Work closely with security and risk leaders to foresee and mitigate risks, ensuring ethical AI implementation and compliance with upcoming regulations.
+Assist project teams with technical review boards and design authority approvals, ensuring compliance with data privacy, security and regulatory requirements in AI solution design and implementation.
+Develop and maintain contact with client stakeholders and contribute to proposal development.
+Manage diverse teams within an inclusive team culture where people are recognized for their contribution.
+Develop the capability of junior team members through ‘on the job’ training and formal development programmes.
+At Deloitte we believe the best impact is the value we add, not the hours we sit at our desk. We carefully consider agile ways of working, both formal and informal, that allow for the best impact for our people and our clients. Please speak to your recruiter about the working pattern that works best for you.
+
+Connect to your skills and professional experience.
+
+We are looking for candidates who are able to demonstrate skills and experience in some of the following.
+All candidates must hold a BSc of computer engineering or equivalent and have 7+ years of experience in data science and analytics.
+Essential
+Experience in architecture related disciplines.
+Background in data science with good understanding of concepts relevant to AI/ML.
+Experience in implementing cloud-based AI/ML workloads across one or more CSPs or third-party vendor technologies, including Google PaLM and Vertex AI, Azure OpenAI Services and AzureML, AWS Bedrock and Sagemaker, Dataiku, Databricks, Snowflake SnowPark and Snowflake Cortex, Data Robot.
+Experience in architecting scalable, performant & cost optimized AI/ML solutions leveraging; serverless technologies, container / Kubernetes based deployments, GPU compute infrastructure.
+Working knowledge of generative AI and hands on experience in deploying and hosting Large Foundational Models.
+Experience with LLM architecture (e.g., Transformer, GANs, VAEs), Fine-tuning, Retrieval Augmented Generation techniques and Context embedding, Vector database technologies and Semantic Search techniques & tools.
+Experience in writing robust and efficient code in Python.
+Experience in using tools related to deep learning like PyTorch, TensorFlow, LangChain.
+Experience in designing & implementing key MLOps capabilities & frameworks in delivering robust train, test, monitor and improve lifecycles for AI/ML model deployments.
+Knowledge in developing and integrating APIs especially related to serve ML models.
+Knowledge on building solutions that are integrated with the enterprise to deliver end-to-end solutions.
+Experience in working within an architecture function and presenting architectural designs to a variety of stakeholders (incl. Technical Design Authorities or Architecture Boards).
+Ability to demonstrate senior stakeholder management skills and collaborate effectively with multidisciplinary teams.
+Ability to bring teams together and leading technical programmes to drive success through applying coaching, facilitation, stakeholder management and expectation management capabilities.
+Strong communication and collaboration abilities, with the capability to work effectively with cross-functional teams and stakeholders.
+Ability to contribute to ‘go-to-market’ activities such as responding to RFI / RFPs and developing high-quality proposal materials.
+Desirable
+Advanced degrees in Computer Science or Data Science or equivalent.
+Professional certifications in AI/ML technologies and Cloud platforms.
+
+Connect to your service line - Technology and Transformation
+
+Distinctive thinking, deep expertise, and collaborative working. That’s what connects us. That’s what makes us Deloitte. If you want to help solve some of the biggest challenges around, join us. Together, we’ll make an impact that matters.
+
+Connect to your Industry.
+
+“What attracted me to Deloitte were the endless opportunities and the collective experience of other like-minded individuals. Deloitte’s clients include many of the world’s largest organizations; I wanted to be part of a team that made a difference that I could be proud of.” Dan, Technology & Transformation
+
+Personal independence.
+
+Regulation and controls are standard practice in our industry and Deloitte is no exception. These controls provide important legal protection for both you and the firm. We are subject to several audit regulations, one of which requires that certain colleagues abide by specific personal independence constraints. This can mean that you and your "Immediate Family Members" are not permitted to hold certain financial interests (shares, funds, bonds etc.) with audit clients of the firm. The recruitment team will provide further detail as you progress through the recruitment process.
+
+Our commitment to you
+
+Making an impact is more than just what we do: it’s why we’re here. So we work hard to create an environment where you can experience a purpose you believe in, the freedom to be you, and the capacity to go further than ever before.
+We want you. The true you. Your own strengths, perspective, and personality. So, we’re nurturing a culture where everyone belongs, feels supported and heard, and is empowered to make a valuable, personal contribution. You can be sure we’ll take your wellbeing seriously, too. Because it’s only when you’re comfortable and at your best that you can make the kind of impact you, and we, live for.
+Your expertise is our capability, so we’ll make sure it never stops growing. Whether it’s from the complex work you do, or the people you collaborate with, you’ll learn every day. Through world-class development, you’ll gain invaluable technical and personal skills. Whatever your level, you’ll learn how to lead.
+
+Connect to your next step.
+
+A career at Deloitte is an opportunity to develop in any direction you choose. Join us and you’ll experience a purpose you can believe in and an impact you can see. You’ll be free to bring your true self to work every day. And you’ll never stop growing, whatever your level.

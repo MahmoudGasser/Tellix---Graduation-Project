@@ -1,0 +1,63 @@
+{
+  "job_title": "senior specialist service operations",
+  "seniority": "senior",
+  "required_skills": [
+    "troubleshooting",
+    "incident management",
+    "problem management",
+    "technical communication",
+    "documentation",
+    "log analysis",
+    "distributed architectures"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "powershell",
+    "windows",
+    "api",
+    "middleware",
+
+    "cupps",
+    "touchpoints",
+    "smart path",
+    "flex",
+    "maestro"
+  ],
+  "preferred_tools_tech": [
+    "python"
+  ],
+  "responsibilities": [
+    "own complex incidents",
+    "act as technical lead",
+    "validate incident quality",
+    "identify operational risks",
+    "perform root cause analysis",
+    "support post-incident reviews",
+    "design automation workflows"
+  ],
+  "domain_keywords": [
+    "airports",
+    "airlines",
+    "air travel",
+    "passenger processing",
+    "transportation",
+    "government",
+    "service operations",
+    "devops",
+    "pax"
+  ],
+  "education_requirements": [
+    "computer science degree",
+    "electronic engineering diploma",
+    "telecommunications certificate",
+    "mcse certification",
+    "ccnp certification",
+    "rhsca certification",
+    "aix advanced certification",
+    "itil foundation certificate"
+  ],
+  "years_experience_required": "5+ years",
+  "employment_type": "",
+  "location_type": "hybrid",
+  "must_have_phrases": []
+}

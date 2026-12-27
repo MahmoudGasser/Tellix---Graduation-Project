@@ -1,0 +1,31 @@
+{
+  "job_title": "",
+  "seniority": "mid",
+  "required_skills": [
+    "problem solving",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "java",
+    "soap/restful services",
+    "api management"
+  ],
+  "responsibilities": [
+    "design, develop, and maintain middleware components",
+    "implement integration solutions",
+    "document middleware architecture"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "computer science",
+    "information technology",
+    "related field"
+  ],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in middleware development and support",
+    "good communication and teamwork skills"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "cv-export-service",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "html-docx-js": "^0.3.1",
+    "html-to-docx": "^1.8.0",
+    "puppeteer": "^24.36.0"
+  },
+  "description": ""
+}

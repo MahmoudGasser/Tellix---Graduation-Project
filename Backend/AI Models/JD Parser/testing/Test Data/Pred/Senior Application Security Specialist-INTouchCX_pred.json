@@ -1,0 +1,50 @@
+{
+  "job_title": "Senior Application Security Specialist",
+  "seniority": "senior",
+  "required_skills": [
+    "security certifications",
+    "professional experience in application security assessments",
+    "professional experience in penetration testing",
+    "professional experience with .NET (C#)",
+    "professional experience with Python",
+    "professional experience with ASP",
+    "professional experience with penetration testing tools",
+    "experience deploying tools that integrate with CI/CD pipelines",
+    "familiarity with agile coding practices",
+    "familiarity with OWASP",
+    "familiarity with OWASP Testing Project"
+  ],
+  "required_tools_tech": [
+    ".NET (C#)",
+    "Python",
+    "ASP",
+    "penetration testing tools (e.g., Burp Suite, ZAP, SQLMap)",
+    "vulnerability scanning tools",
+    "CI/CD pipelines"
+  ],
+  "responsibilities": [
+    "assess software and applications for security vulnerabilities",
+    "work with the development team to identify security impacts",
+    "develop and implement tools for software security testing",
+    "provide security reviews and approvals",
+    "implement automated vulnerability scanning tools",
+    "champion SSDLC development and implementation",
+    "document and communicate issues",
+    "identify methods to bolster threat detection and prevention",
+    "liaison with contracted third parties",
+    "attend client meetings and respond to questionnaires"
+  ],
+  "domain_keywords": [
+    "customer experience management",
+    "digital engagement",
+    "AI and automation solutions"
+  ],
+  "education_requirements": [
+    "bachelor's degree in Computer Science or equivalent"
+  ],
+  "years_experience_required": [
+    "5+ years of comparable work experience"
+  ],
+  "employment_type": "full-time",
+  "location_type": ""
+}

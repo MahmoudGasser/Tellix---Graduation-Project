@@ -1,0 +1,69 @@
+{
+  "job_title": "Computer Vision Software Engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "communication",
+    "teamwork",
+    "image processing",
+    "machine learning",
+    "deep learning",
+    "object detection",
+    "semantic segmentation",
+    "face recognition",
+    "feature extraction",
+    "video coding standards",
+    "reconstruction",
+    "feature detection",
+    "motion detection",
+    "segmentation",
+    "tracking",
+    "classification",
+    "real-time video analytics"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "python",
+    "java",
+    "matlab",
+    "opencv",
+    "gpu",
+    "cuda",
+    "opencl",
+    "ffmpeg",
+    "vlc",
+    "arm",
+    "dsp",
+    "vliw",
+    "simd",
+    "mpeg4",
+    "h264",
+    "h265"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "develop and evaluate computer vision algorithms",
+    "implement and optimize machine learning algorithms",
+    "analyze and optimize algorithms",
+    "analyze data and implement transformation logic",
+    "understand object-oriented analysis and design techniques"
+  ],
+  "domain_keywords": [
+    "computer vision",
+    "video analytics",
+    "embedded system"
+  ],
+  "education_requirements": [
+    "bachelor in computer vision",
+    "master's in computer vision"
+  ],
+  "years_experience_required": "1-3 years",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong programming experience with python",
+    "strong experience with opencv",
+    "strong programming skills",
+    "strong teamwork orientation"
+  ]
+}

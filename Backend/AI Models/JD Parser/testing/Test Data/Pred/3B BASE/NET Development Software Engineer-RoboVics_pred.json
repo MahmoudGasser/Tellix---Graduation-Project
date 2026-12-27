@@ -1,0 +1,35 @@
+{
+  "job_title": ".net development software engineer",
+  "seniority": "",
+  "required_skills": [
+    "problem solving",
+    "code review"
+  ],
+  "required_tools_tech": [
+    ".net framework",
+    "c#",
+    "wpf",
+    "version control tools",
+    "developing web services"
+  ],
+  "responsibilities": [
+    "maintain and improve company products",
+    "translate application storyboards and use cases",
+    "ensure performance, quality, and responsiveness"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [
+    "bs/ms degree in computer science, engineering or a related field"
+  ],
+  "years_experience_required": "1 year of experience as a software developer",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong knowledge of .net framework",
+    "strong understanding of .net framework",
+    "strong knowledge of c#",
+    "good knowledge of relational databases",
+    "good knowledge of version control tools",
+    "good knowledge of developing web services"
+  ]
+}

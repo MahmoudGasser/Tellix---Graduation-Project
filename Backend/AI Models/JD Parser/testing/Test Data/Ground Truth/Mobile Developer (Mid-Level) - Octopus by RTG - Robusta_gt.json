@@ -1,0 +1,52 @@
+{
+  "job_title": "Mid-Level Mobile Developer",
+  "seniority": "mid",
+  "required_skills": [
+    "clean code",
+    "structured architecture",
+    "performance optimization",
+    "error handling"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "swift",
+    "kotlin",
+    "rest api",
+    "azure",
+    "oauth2",
+    "openid connect",
+    "ci/cd",
+    "ios",
+    "android"
+  ],
+  "preferred_tools_tech": [
+    "auth0"
+  ],
+  "responsibilities": [
+    "developing native mobile applications",
+    "implementing secure authentication flows",
+    "integrating with azure-based restful apis",
+    "building offline-first capabilities",
+    "designing scalable mobile architectures",
+    "design and implement production-ready mobile applications",
+    "integrate apis with proper error handling",
+    "implement secure authentication",
+    "ensure high standards of performance",
+    "contribute to technical and architectural decisions",
+    "collaborate closely with backend engineers"
+  ],
+  "domain_keywords": [
+    "travel tech"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "3+ years",
+  "employment_type": "",
+  "location_type": "remote",
+  "must_have_phrases": [
+    "fluency in english",
+    "strong experience in native mobile development",
+    "solid understanding of rest apis",
+    "strong knowledge of mobile security best practices",
+    "fluent english communication skills"
+  ]
+}

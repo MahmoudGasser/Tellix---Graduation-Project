@@ -1,0 +1,36 @@
+{
+  "job_title": "Machine Learning Engineer",
+  "seniority": "",
+  "required_skills": [
+    "Problem-solving"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "Python",
+    "R",
+    "Docker",
+    "Kubernetes"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Develop AI Solutions",
+    "Industrialise Machine Learning Systems",
+    "Build Advanced Analytics Platforms",
+    "Leverage Cloud Tools"
+  ],
+  "domain_keywords": [
+    "Data",
+    "Analytics",
+    "AI"
+  ],
+  "education_requirements": [
+    "Degree in Computer Engineering, Telecommunications Engineering, or related technical disciplines in software engineering"
+  ],
+  "years_experience_required": "Minimum of 4 years as a machine learning engineer or similar role",
+  "employment_type": "Full-time",
+  "location_type": "Onsite",
+  "must_have_phrases": [
+    "Prior work in data & analytics consulting or similar domains",
+    "Delivering AI/ML or LLM-based solutions to clients"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "job_title": "senior python backend developer",
+  "seniority": "senior",
+  "required_skills": [
+    "english proficiency"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "python",
+    "django",
+    "django rest framework",
+    "aws",
+    "oauth",
+    "celery",
+    "redis",
+    "rabbitmq",
+    "docker",
+    "github actions",
+    "sql",
+    "git",
+    "sentry"
+  ],
+  "preferred_tools_tech": [
+    "postgresql",
+    "vue.js",
+    "pytest",
+    "flake8",
+    "bandit",
+    "wemake-python-styleguide",
+    "mollie",
+    "stripe",
+    "paypal",
+    "django-waffle",
+    "ckeditor",
+    "poetry",
+    "fabric",
+    "django channels",
+    "pymupdf",
+    "pillow",
+    "heif-image-plugin"
+  ],
+  "responsibilities": [
+    "create scalable services",
+    "ensure web security",
+    "ensure user experience",
+    "handle high-traffic platform"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "remote",
+  "must_have_phrases": []
+}

@@ -1,0 +1,15 @@
+{
+  "job_title": "senior data scientist",
+  "seniority": "senior",
+  "required_skills": [],
+  "preferred_skills": ["agile", "scrum", "communication skills", "cloud certifications"],
+  "required_tools_tech": ["python", "tensorflow", "pytorch", "sql", "postgresql", "mysql", "mongodb", "restful apis", "microservices", "aws", "azure", "gcp", "sagemaker", "lambda", "azure ml", "llama", "mistral", "gpt", "langchain", "langraph", "vector databases", "rag", "agentic ai", "multi-agent systems", "ci/cd", "devops", "prompt engineering", "chain of thought"],
+  "preferred_tools_tech": [],
+  "responsibilities": ["build llms", "fine-tune llms", "deploy llms", "implement agentic ai", "implement multi-agent systems", "implement rag workflows", "design ai/ml models", "develop ai/ml models", "integrate with enterprise systems", "work with vector databases", "work with genai toolchains", "apply prompt engineering", "apply chain of thought", "deploy models on cloud", "maintain production pipelines", "contribute to ci/cd", "contribute to devops"],
+  "domain_keywords": ["genai", "ai/ml", "llms", "enterprise systems", "cloud"],
+  "education_requirements": [],
+  "years_experience_required": "5-7 years",
+  "employment_type": "full-time",
+  "location_type": "onsite",
+  "must_have_phrases": []
+}

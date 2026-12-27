@@ -1,0 +1,20 @@
+Full job description
+Job Title: Network & Voice Engineer
+Location: Cairo Smart Village, Egypt
+Job Type: Full-time
+
+Job Summary:
+Experienced Network & Voice Engineer with expertise in Cisco & Avaya IP Telephony, VoIP, and Contact Center solutions.
+
+Key Skills & Responsibilities:
+
+Manage Cisco & Avaya voice platforms (Call Manager, UCCX, CUC, Avaya ACM/SMGR/SM)
+Configure & troubleshoot VoIP, SIP, SBC (CUBE/Ribbon), and media gateways
+Handle Contact Center solutions (Avaya, Genesys, Imagicle, IVR scripting)
+Manage Microsoft Teams Voice, Cisco Expressway (MRA/B2B), WebEx
+Design call flows, routing, voicemail, and ensure system security
+Collaborate with vendors & stakeholders for issue resolution
+Support VMware, UCS, HyperFlex, and billing systems
+Job Type: Permanent
+
+Work Location: In person

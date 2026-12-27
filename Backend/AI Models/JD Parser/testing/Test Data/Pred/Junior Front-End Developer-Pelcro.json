@@ -1,0 +1,30 @@
+{
+  "job_title": "Front-End Developer",
+  "seniority": "Junior",
+  "required_skills": [
+    "communication"
+  ],
+  "preferred_skills": [],
+  "required_tools_tech": [
+    "ReactJS"
+  ],
+  "preferred_tools_tech": [],
+  "responsibilities": [
+    "Maintain and enhance the Pelcro React Elements library",
+    "Implement responsive and accessible UIs",
+    "Collaborate closely with cross-functional teams",
+    "Take ownership of code quality"
+  ],
+  "domain_keywords": [
+    "Billing"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "0-2 years",
+  "employment_type": "Full-time",
+  "location_type": "Remote",
+  "must_have_phrases": [
+    "Pixel-perfect UI",
+    "Collaboration",
+    "Challenging environments"
+  ]
+}

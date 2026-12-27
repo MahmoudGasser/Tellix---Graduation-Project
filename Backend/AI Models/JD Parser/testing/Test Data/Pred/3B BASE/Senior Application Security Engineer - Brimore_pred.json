@@ -1,0 +1,31 @@
+{
+  "job_title": "",
+  "seniority": "senior",
+  "required_skills": [
+    "problem solving",
+    "code review"
+  ],
+  "required_tools_tech": [
+    "aws",
+    "rest api",
+    "graphql"
+  ],
+  "responsibilities": [
+    "execute security testing on apps",
+    "remediate security issues"
+  ],
+  "domain_keywords": [
+    "e-commerce",
+    "social commerce"
+  ],
+  "education_requirements": [],
+  "years_experience_required": "5+ years",
+  "employment_type": "full-time",
+  "location_type": "",
+  "must_have_phrases": [
+    "strong experience in web app design",
+    "secure web application design principles",
+    "Metasploit or BurpSuite tools",
+    "OSCP, GWAPT, or CompTIA PenTest+ certifications"
+  ]
+}

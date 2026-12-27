@@ -1,0 +1,50 @@
+{
+  "job_title": "Backend Software Engineer",
+  "seniority": "",
+  "required_skills": [
+    "go (golang)",
+    "python",
+    "software design patterns",
+    "clean architecture",
+    "linux/unix environments",
+    "version control (git)",
+    "problem solving",
+    "attention to detail"
+  ],
+  "preferred_skills": [
+    "react",
+    "typescript"
+  ],
+  "required_tools_tech": [
+    "go (golang)",
+    "python"
+  ],
+  "preferred_tools_tech": [
+    "docker",
+    "ci/cd pipelines"
+  ],
+  "responsibilities": [
+    "design, develop, and maintain backend web services",
+    "build and maintain desktop applications",
+    "collaborate with front-end engineers",
+    "participate in system architecture discussions",
+    "write clean, testable, and well-documented code",
+    "conduct code reviews",
+    "identify and resolve performance bottlenecks",
+    "resolve bugs and technical issues",
+    "work with QA, product, and hardware teams"
+  ],
+  "domain_keywords": [],
+  "education_requirements": [],
+  "years_experience_required": "",
+  "employment_type": "",
+  "location_type": "",
+  "must_have_phrases": [
+    "solid experience building backend web services",
+    "strong proficiency in Python",
+    "familiarity with software design patterns",
+    "comfortable working in Linux/Unix environments",
+    "strong problem-solving skills",
+    "attention to detail"
+  ]
+}
